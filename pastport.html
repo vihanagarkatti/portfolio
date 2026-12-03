@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PastPort | Viha Nagarkatti</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&family=Roboto:ital,wght@0,400;0,500;0,700;0,900;1,400&family=Space+Grotesk:wght@500;600;700&family=Nunito:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    .screen-gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 16px; margin: 24px 0; }
+    .screen-item img { width: 100%; height: auto; display: block; border-radius: 8px; border: 1px solid var(--faint); transition: transform .2s ease, box-shadow .2s ease; }
+    .screen-item img:hover { transform: translateY(-4px); box-shadow: 0 12px 32px rgba(12,16,22,0.12); }
+    .screen-caption { font-size: 0.75rem; color: var(--mid); margin-top: 8px; line-height: 1.4; font-style: italic; }
+    .img-full { margin: 28px 0; border-radius: 8px; overflow: hidden; border: 1px solid var(--faint); }
+    .img-full img { width: 100%; height: auto; display: block; }
+    .img-caption { padding: 10px 16px; font-size: 0.78rem; color: var(--mid); font-style: italic; border-top: 1px solid var(--faint); background: var(--shelf-bg); }
+    :root{--pp:#b7791f;--pp-bg:#fbf1dc}
+    .pp-ph{background:var(--pp-bg);border:1.5px dashed rgba(183,121,31,.45);border-radius:8px;padding:34px 20px;text-align:center;margin:22px 0;color:#8a5a12;font-size:.82rem}
+    .pp-ph b{display:block;font-family:var(--font-mono);font-size:.68rem;letter-spacing:.1em;text-transform:uppercase;margin-bottom:6px}
+    .pp-ph code{font-size:.72rem;background:rgba(183,121,31,.12);padding:3px 8px;border-radius:4px}
+    .pp-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin:22px 0}
+    .pp-card{border:1.5px solid var(--faint);border-radius:8px;padding:16px 18px;background:var(--paper)}
+    .pp-card h4{font-size:.88rem;margin:0 0 6px}.pp-card p{font-size:.82rem;color:var(--mid);line-height:1.55;margin:0}
+    .pp-card .k{font-family:var(--font-mono);font-size:.64rem;letter-spacing:.1em;text-transform:uppercase;color:var(--pp);display:block;margin-bottom:6px}
+    .fix{display:grid;grid-template-columns:1fr 28px 1fr;gap:10px;align-items:stretch;margin:14px 0}
+    .fix>div{border-radius:8px;padding:14px 16px;font-size:.84rem;line-height:1.55}
+    .fix .was{background:#fdecec;border:1.5px solid #f3c6c6;color:#7a2a2a}.fix .now{background:#e8f5ea;border:1.5px solid #bfe0c5;color:#1f5a2c}
+    .fix small{display:block;font-family:var(--font-mono);font-size:.62rem;letter-spacing:.1em;text-transform:uppercase;margin-bottom:5px;opacity:.75}
+    .fix .ar{display:grid;place-items:center;color:var(--pp);font-weight:700}
+    .pp-links{display:flex;gap:12px;flex-wrap:wrap;margin:22px 0 6px}
+    .pp-gal{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;margin:22px 0;align-items:start}
+    .pp-gal.one{grid-template-columns:1fr}
+    .pp-gal figure{margin:0;border:1.5px solid var(--faint);border-radius:8px;overflow:hidden;background:#fff}
+    .pp-gal img{width:100%;display:block;aspect-ratio:16/9;object-fit:cover}
+    .pp-gal figcaption{font-size:.76rem;line-height:1.45;color:var(--mid);padding:9px 12px;border-top:1px solid var(--faint)}
+    .dd-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:16px;margin-top:20px;align-items:start}
+    .dd{margin:0;border:1.5px solid var(--faint);border-radius:8px;overflow:hidden;background:#fff}
+    .dd img{width:100%;display:block;aspect-ratio:16/9;object-fit:cover}
+    .dd figcaption{padding:14px 16px}
+    .dd .k{font-family:var(--font-mono);font-size:.64rem;letter-spacing:.1em;text-transform:uppercase;color:var(--pp);display:block;margin-bottom:4px}
+    .dd h4{font-size:.92rem;margin:0 0 8px}
+    .dd ul{margin:0;padding-left:18px;font-size:.8rem;line-height:1.55;color:var(--mid)}
+    .dd li+li{margin-top:3px}
+    @media(max-width:640px){.fix{grid-template-columns:1fr}.fix .ar{display:none}}
+  </style>
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo"><span class="nav-logo-dot"></span>Viha's Portfolio</a>
+    <ul class="nav-links">
+      <li><a href="index.html?home=1">Home</a></li>
+      <li><a href="projects.html" class="active">Projects</a></li>
+      <li><a href="work.html">Experience</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="mailto:vihanagarkatti@gmail.com" class="nav-cta">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<div class="page">
+  <a href="projects.html" class="back-link">
+    <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M10 12L6 8l4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+    Back to projects
+  </a>
+
+  <header class="cs-hero fade-up">
+    <div class="cs-meta">
+      <span class="tag tag-filled" style="background:#b7791f;border-color:#b7791f;">Meta VR Hackathon</span>
+      <span class="tag tag-outline">VR design</span>
+      <span class="tag tag-soft">Education</span>
+      <span class="tag tag-soft">Oct 2026</span>
+    </div>
+    <h1 class="cs-title">PastPort, History You Can Walk Through</h1>
+    <p class="cs-subtitle">A VR learning game where children step into the past. You do not read about ancient Egypt, you fish in the Nile, build a pyramid and learn along the way. Designed for a Meta VR hackathon.</p>
+
+    <div class="label-strip"><div><small>Format</small><b>VR learning game, Meta Quest 2</b></div><div><small>Audience</small><b>Children first, engaging for many ages</b></div><div><small>My role</small><b>Design research and interaction design</b></div><div><small>Team</small><b>Group of 3</b></div><div><small>When</small><b>Oct 2026, one month</b></div><div class="ls-bc" aria-hidden="true"><div class="ls-bars"></div><div class="ls-code">PASTPORT</div></div></div>
+
+    <div class="pp-links"><a class="btn btn-filled" href="https://pastport.pages.dev/about/" target="_blank" rel="noopener">Play and see project details →</a><a class="btn" href="https://youtu.be/HucGbesainI?si=dfZLRvekjyQbtgqu" target="_blank" rel="noopener">Watch the trailer ↗</a></div>
+    <div class="pp-gal one"><figure><img src="assets/pastport/sphinx.jpg" alt="In VR: the Great Sphinx figurine, ready to take. A tooltip says exactly which button to press." loading="lazy"><figcaption>In VR: the Great Sphinx figurine, ready to take. A tooltip says exactly which button to press.</figcaption></figure></div>
+  </header>
+
+  <div class="cs-body">
+
+    <div class="cs-section fade-up">
+      <span class="cs-section-label">01 · The idea</span>
+      <h2>A passport to different times and places</h2>
+      <div class="two-col">
+        <p>PastPort is a learning platform for children to explore different parts of the world and their history through VR. Instead of reading facts, players take part in activities that were part of daily life at that time.</p>
+        <p>We built the first world around ancient Egypt. It begins when the flooding of the Nile creates fertile land, and ends when the Greeks invade Egypt.</p>
+      </div>
+      <div class="pp-gal "><figure><img src="assets/pastport/intro.jpg" alt="The start screen: the journey, the 14 treasures and the controls" loading="lazy"><figcaption>The start screen: the journey, the 14 treasures and the controls</figcaption></figure><figure><img src="assets/pastport/pyramids.jpg" alt="Era 3 of 7: The Age of the Pyramids, with objectives and a progress bar" loading="lazy"><figcaption>Era 3 of 7: The Age of the Pyramids, with objectives and a progress bar</figcaption></figure><figure><img src="assets/pastport/alex.jpg" alt="Era 7 of 7: Greek Egypt, Alexandria" loading="lazy"><figcaption>Era 7 of 7: Greek Egypt, Alexandria</figcaption></figure></div>
+    </div>
+
+    <div class="cs-section fade-up">
+      <span class="cs-section-label">02 · My role</span>
+      <h2>Design research and interaction design</h2>
+      <div class="two-col">
+        <p>I worked with two other designers on PastPort. Most of the work was shared, and I focused on design research and interaction design: how to make the experience better for the player.</p>
+        <p>I suggested the types of sound that make it more engaging, a task completion sound, and ways to make the process feel seamless and keep players engaged.</p>
+      </div>
+      <div class="pp-list">
+        <div class="pp-card"><span class="k">Team</span><h4>Group of 3</h4><p>Me and two other designers, over one month.</p></div>
+        <div class="pp-card"><span class="k">Tools</span><h4>Claude Code, WebXR, Meta Quest 2</h4><p>Claude Code helped us ideate and move faster. We tested in WebXR, and on a Meta Quest 2 to see how interactions, haptics, sound and micro-interactions work together.</p></div>
+      </div>
+    </div>
+
+    <div class="cs-section fade-up">
+      <span class="cs-section-label">03 · Research</span>
+      <h2>What we learned about VR and learning</h2>
+      <div class="insight-grid">
+        <div class="insight-card"><span class="insight-card-icon">🎯</span><h4>One task at a time</h4><p>In VR, users do not get distracted much because they usually focus on one task at a time. That made it a strong space for learning.</p></div>
+        <div class="insight-card"><span class="insight-card-icon">👀</span><h4>Visual learning</h4><p>Users learn visually. Seeing and doing makes history easier to take in than reading about it.</p></div>
+        <div class="insight-card"><span class="insight-card-icon">👨‍👩‍👧</span><h4>Wider than children</h4><p>Children were our primary audience, but the experience also engaged many age groups.</p></div>
+      </div>
+    </div>
+
+    <div class="cs-section fade-up">
+      <span class="cs-section-label">04 · Design</span>
+      <h2>Learning by doing</h2>
+      <p>We turned each part of Egyptian history into something to do, with a narrator who tells the story and takes you around so you are part of it.</p>
+      <div class="pp-list">
+        <div class="pp-card"><span class="k">Narrator</span><h4>A fisherman who guides you</h4><p>A narrator, the fisherman, travels with you down the Nile. Ask him for help any time with T, or on Quest with X. Voice can be stopped or turned off.</p></div>
+        <div class="pp-card"><span class="k">Activity</span><h4>Fishing in the Nile</h4><p>Learn facts about the river while you fish.</p></div>
+        <div class="pp-card"><span class="k">Activity</span><h4>Building the pyramids</h4><p>Learn how they were built, such as loosening the soil and how heavy the stones really were.</p></div>
+        <div class="pp-card"><span class="k">Activity</span><h4>The Sphinx and scriptures</h4><p>See how big the Sphinx is, and learn about scriptures by hovering over them.</p></div>
+        <div class="pp-card"><span class="k">Activity</span><h4>Rituals</h4><p>Learn rituals such as offering fruits to certain people.</p></div>
+        <div class="pp-card"><span class="k">Art direction</span><h4>Familiar, not photoreal</h4><p>Animated and slightly abstract, close to games players have already played. Not exactly Roblox, and not very realistic either.</p></div>
+      </div>
+      <div class="pp-gal "><figure><img src="assets/pastport/names.jpg" alt="Hieroglyph columns you can read. "Trigger: Read this name"" loading="lazy"><figcaption>Hieroglyph columns you can read. "Trigger: Read this name"</figcaption></figure><figure><img src="assets/pastport/quiz.jpg" alt="Farmer Meri asks a question and the right answer turns green" loading="lazy"><figcaption>Farmer Meri asks a question and the right answer turns green</figcaption></figure><figure><img src="assets/pastport/hall-vr.jpg" alt="The Hall of Treasures in VR" loading="lazy"><figcaption>The Hall of Treasures in VR</figcaption></figure></div>
+    </div>
+
+    <div class="cs-section fade-up">
+      <span class="cs-section-label">05 · Design decisions</span>
+      <h2>The decisions you can see in the screens</h2>
+      <p>Each screen carries small decisions, based on how people learn and how they behave in VR.</p>
+      <div class="dd-grid"><figure class="dd"><img src="assets/pastport/onboard.jpg" alt="Onboarding that teaches by doing" loading="lazy"><figcaption><span class="k">Onboarding</span><h4>Onboarding that teaches by doing</h4><ul><li>Lesson 1 of 4: walk, run and select, one skill at a time.</li><li>Done steps are ticked and greyed, the current step is highlighted yellow.</li><li>Both controllers are drawn and labelled LEFT and RIGHT, with the trigger called out as "pointing finger".</li><li>A real SELECT button to practise on.</li><li>"Skip this step" and "Skip training" respect players who already know VR.</li></ul></figcaption></figure><figure class="dd"><img src="assets/pastport/sphinx.jpg" alt="Tooltips that name the button and the object" loading="lazy"><figcaption><span class="k">Affordance</span><h4>Tooltips that name the button and the object</h4><ul><li>"Trigger: Take: Great Sphinx figurine" says what to press and what it does.</li><li>A soft glow shows what can be picked up.</li><li>A laser pointer with a dot cursor shows exactly where you are aiming.</li></ul></figcaption></figure><figure class="dd"><img src="assets/pastport/names.jpg" alt="Reading names on real-size columns" loading="lazy"><figcaption><span class="k">Learning by doing</span><h4>Reading names on real-size columns</h4><ul><li>"Trigger: Read this name" invites you to read a hieroglyph name in context.</li><li>Columns and walls are covered in hieroglyphs at real scale.</li><li>The start screen tells players to look up, so scale is felt, not told.</li></ul></figcaption></figure><figure class="dd"><img src="assets/pastport/tiles.jpg" alt="Hieroglyph picture tiles" loading="lazy"><figcaption><span class="k">Learning by doing</span><h4>Hieroglyph picture tiles</h4><ul><li>Tiles pair a picture (fish, chisel, beetle) with its hieroglyph sound.</li><li>The tooltip combines two inputs: "Trigger + grip".</li><li>A separate "A: Use · Talk" prompt shows what the other button does.</li></ul></figcaption></figure><figure class="dd"><img src="assets/pastport/quiz.jpg" alt="Questions with clear feedback" loading="lazy"><figcaption><span class="k">Reward and feedback</span><h4>Questions with clear feedback</h4><ul><li>Farmer Meri asks a question tied to what you just did.</li><li>The right answer turns green with a tick, and an explanation follows.</li><li>A Continue button controls the pace.</li><li>The narration card above has Stop, Repeat and Skip.</li></ul></figcaption></figure><figure class="dd"><img src="assets/pastport/pyramids.jpg" alt="Objectives and a progress bar" loading="lazy"><figcaption><span class="k">Wayfinding</span><h4>Objectives and a progress bar</h4><ul><li>Objectives sit top left as a checklist, so the next task is always visible.</li><li>Optional tasks are marked "Bonus" and greyed.</li><li>The progress bar shows the era, for example 3 / 7 The Age of the Pyramids, with its dates.</li><li>A counter shows treasures found, 0 / 14.</li><li>Shortcut keys appear on every button.</li><li>Toggles for the guide path and the voice.</li></ul></figcaption></figure><figure class="dd"><img src="assets/pastport/alex.jpg" alt="Subtitles for the narrator" loading="lazy"><figcaption><span class="k">Accessibility</span><h4>Subtitles for the narrator</h4><ul><li>The fisherman's words appear on screen as he speaks them.</li><li>Counted tasks, such as finding the name "Ptolemy" in all three scripts (0/3), show progress.</li><li>The era name and dates stay at the top.</li></ul></figcaption></figure><figure class="dd"><img src="assets/pastport/intro.jpg" alt="One start screen for every device" loading="lazy"><figcaption><span class="k">Onboarding</span><h4>One start screen for every device</h4><ul><li>The journey, the 14 treasures and all controls are on one card.</li><li>Desktop and Quest controls are listed separately.</li><li>"Start on desktop", "Enter VR" and "Choose an era" are clear choices.</li><li>If no headset is found, a message says so and desktop mode still works.</li><li>Controllers buzz when you touch, grab or finish something.</li></ul></figcaption></figure><figure class="dd"><img src="assets/pastport/hall-vr.jpg" alt="A collection you can keep" loading="lazy"><figcaption><span class="k">Reward</span><h4>A collection you can keep</h4><ul><li>A panel shows "Your treasures: 7 / 14".</li><li>"Download all (ZIP)" gives 3D-printable files, with Home and Choose an era beside it.</li><li>Each plinth has a label, and the treasures stand at real size.</li></ul></figcaption></figure></div>
+    </div>
+
+    <div class="cs-section fade-up">
+      <span class="cs-section-label">06 · Interaction</span>
+      <h2>Making it feel real</h2>
+      <div class="pp-list">
+        <div class="pp-card"><span class="k">Scale</span><h4>Show how big things really are</h4><p>Players see how big the pyramids are and how tall the people were, rather than being told.</p></div>
+        <div class="pp-card"><span class="k">Sound</span><h4>A world you can hear</h4><p>The river, fire, water, soil, walking characters and animals like cats.</p></div>
+        <div class="pp-card"><span class="k">Haptics</span><h4>Activities you can feel</h4><p>Fishing, plowing the soil and hovering over scriptures all give haptic feedback. Controllers buzz when you touch, grab or finish something.</p></div>
+        <div class="pp-card"><span class="k">Haptics</span><h4>Weight you can feel</h4><p>Carrying a heavy piece of rock takes slightly extra effort, so the player understands how heavy it really was.</p></div>
+      </div>
+      <div class="pp-gal "><figure><img src="assets/pastport/tiles.jpg" alt="Picture tiles for hieroglyphs: "Trigger + grip: Picture tile: chisel"" loading="lazy"><figcaption>Picture tiles for hieroglyphs: "Trigger + grip: Picture tile: chisel"</figcaption></figure><figure><img src="assets/pastport/names.jpg" alt="Reading a name on a column" loading="lazy"><figcaption>Reading a name on a column</figcaption></figure><figure><img src="assets/pastport/quiz.jpg" alt="Questions after an activity, with clear right-answer feedback" loading="lazy"><figcaption>Questions after an activity, with clear right-answer feedback</figcaption></figure></div>
+    </div>
+
+    <div class="cs-section fade-up">
+      <span class="cs-section-label">07 · Rewards</span>
+      <h2>Treasures you can keep</h2>
+      <div class="two-col">
+        <p>There are 14 treasures to find along the journey, hidden somewhere different each time. A counter in the corner shows how many you have, and the Hall of Treasures at the end shows everything you found.</p>
+        <p>Each treasure can be downloaded as a 3D-printable STL file, in millimetres with a flat base, so a player can print it at home or at school.</p>
+      </div>
+      <div class="pp-gal "><figure><img src="assets/pastport/hall-vr.jpg" alt="Your treasures: 7 of 14, with a Download all (ZIP) button" loading="lazy"><figcaption>Your treasures: 7 of 14, with a Download all (ZIP) button</figcaption></figure><figure><img src="assets/pastport/hall.jpg" alt="The Hall of Treasures at 14 of 14, with the fisherman explaining what you found" loading="lazy"><figcaption>The Hall of Treasures at 14 of 14, with the fisherman explaining what you found</figcaption></figure></div>
+    </div>
+
+    <div class="cs-section fade-up">
+      <span class="cs-section-label">08 · Iteration</span>
+      <h2>What we got wrong, and how we fixed it</h2>
+
+      <div class="fix"><div class="was"><small>Problem</small>There was no direction on where to go or what to do.</div><div class="ar">→</div><div class="now"><small>Fix</small>Leading lines guide the player, and a sound tells them a task is complete while the task above turns green.</div></div>
+      <div class="fix"><div class="was"><small>Problem</small>The narrator giving the task was not enough. Players needed to know what to do next.</div><div class="ar">→</div><div class="now"><small>Fix</small>The current task always hovers above the player as text, as well as being spoken.</div></div>
+      <div class="fix"><div class="was"><small>Problem</small>A gamified task needs a clear sign of completion, and players want to get something out of a game.</div><div class="ar">→</div><div class="now"><small>Fix</small>A reward on completion, plus collectibles along the journey that can be downloaded as a file and 3D printed.</div></div>
+      <div class="fix"><div class="was"><small>Problem</small>In user testing, players were confused by some overlays and visual elements.</div><div class="ar">→</div><div class="now"><small>Fix</small>We switched up those overlays and visual elements.</div></div>
+      <div class="fix"><div class="was"><small>Problem</small>Players often do not know what the interactions are when they first enter a game.</div><div class="ar">→</div><div class="now"><small>Fix</small>An onboarding that teaches each button and what each movement does.</div></div>
+      <div class="pp-gal "><figure><img src="assets/pastport/pyramids.jpg" alt="Objectives and a progress bar for each era" loading="lazy"><figcaption>Objectives and a progress bar for each era</figcaption></figure><figure><img src="assets/pastport/onboard.jpg" alt="Onboarding: lesson 1 of 4, with skip options" loading="lazy"><figcaption>Onboarding: lesson 1 of 4, with skip options</figcaption></figure><figure><img src="assets/pastport/hall.jpg" alt="Treasures counter: 14 of 14" loading="lazy"><figcaption>Treasures counter: 14 of 14</figcaption></figure></div>
+    </div>
+
+    <div class="cs-section fade-up">
+      <span class="cs-section-label">09 · Testing and outcome</span>
+      <h2>We tested it with real players</h2>
+      <p>We tested the game with 4 to 5 people, including 2 children, on the Quest.</p>
+      <div class="fix"><div class="was"><small>Feedback</small>Players were confused by some of the overlays and visual elements.</div><div class="ar">→</div><div class="now"><small>Fix</small>We changed the overlays and the visual elements that confused them.</div></div>
+      <div class="insight-grid">
+        <div class="insight-card"><span class="insight-card-icon">✅</span><h4>It worked as we expected</h4><p>Our direction, scalability, interactions and immersive techniques all worked well.</p></div>
+        <div class="insight-card"><span class="insight-card-icon">🧒</span><h4>Children were very engaged</h4><p>Both children who tested it stayed engaged.</p></div>
+        <div class="insight-card"><span class="insight-card-icon">🌍</span><h4>They wanted more</h4><p>The children told us they would like more environments, for more places.</p></div>
+      </div>
+    </div>
+
+    <div class="cs-section fade-up">
+      <span class="cs-section-label">10 · Micro interactions</span>
+      <h2>The small details</h2>
+      <div class="pp-list">
+        <div class="pp-card"><span class="k">Wayfinding</span><h4>Leading lines</h4><p>Show where to go next.</p></div>
+        <div class="pp-card"><span class="k">Feedback</span><h4>Completion sound and green task</h4><p>A sound plays and the task above turns green when it is done.</p></div>
+        <div class="pp-card"><span class="k">Guidance</span><h4>Task text above the player</h4><p>Always visible, so the next step is never lost.</p></div>
+        <div class="pp-card"><span class="k">Reward</span><h4>Collectibles</h4><p>Collected through the journey, downloadable and 3D printable.</p></div>
+        <div class="pp-card"><span class="k">Learning</span><h4>Hover over scriptures</h4><p>Haptic feedback as you read them.</p></div>
+        <div class="pp-card"><span class="k">Effort</span><h4>Heavy stones</h4><p>Haptics add effort when carrying a heavy rock.</p></div>
+        <div class="pp-card"><span class="k">Onboarding</span><h4>Button and movement tutorial</h4><p>Teaches each button and movement before play.</p></div>
+        <div class="pp-card"><span class="k">Ambience</span><h4>Layered sound</h4><p>River, fire, water, soil, footsteps and animals.</p></div>
+      </div>
+      <div class="pp-gal "><figure><img src="assets/pastport/sphinx.jpg" alt="Tooltips name the button and the object" loading="lazy"><figcaption>Tooltips name the button and the object</figcaption></figure><figure><img src="assets/pastport/tiles.jpg" alt="Prompts such as "A: Use / Talk"" loading="lazy"><figcaption>Prompts such as "A: Use / Talk"</figcaption></figure><figure><img src="assets/pastport/onboard.jpg" alt="Controller guides light up in the tutorial" loading="lazy"><figcaption>Controller guides light up in the tutorial</figcaption></figure><figure><img src="assets/pastport/hall-vr.jpg" alt="Treasures counter and download panel" loading="lazy"><figcaption>Treasures counter and download panel</figcaption></figure></div>
+    </div>
+
+    <div class="cs-section fade-up">
+      <span class="cs-section-label">11 · Takeaways</span>
+      <h2>What PastPort taught me</h2>
+      <div class="insight-grid">
+        <div class="insight-card"><span class="insight-card-icon">✅</span><h4>Always show completion</h4><p>Gamified tasks need a clear reward so players know they are done.</p></div>
+        <div class="insight-card"><span class="insight-card-icon">🧭</span><h4>Never leave players guessing</h4><p>Voice alone is not enough. Pair it with text and visual cues for the next step.</p></div>
+        <div class="insight-card"><span class="insight-card-icon">🎁</span><h4>People love to get something out</h4><p>Collectibles you can keep, even in the real world, make progress feel worth it.</p></div>
+        <div class="insight-card"><span class="insight-card-icon">🎮</span><h4>Teach the controls first</h4><p>Most players do not know the interactions when they start, so onboarding is part of the design.</p></div>
+      </div>
+    </div>
+
+    <div class="divider"></div>
+    <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:16px;padding-bottom:48px;">
+      <a href="techie.html" class="btn">← Techie</a>
+      <a href="ara.html" class="btn btn-filled">Next: Ara →</a>
+    </div>
+
+  </div>
+</div>
+
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-left">Viha Nagarkatti</div>
+    <ul class="footer-links">
+      <li><a href="https://www.linkedin.com/in/viha-nagarkatti-382a371a8" target="_blank">LinkedIn</a></li>
+      <li><a href="mailto:vihanagarkatti@gmail.com">Email</a></li>
+      <li><a href="projects.html">Projects</a></li>
+    </ul>
+  </div>
+</footer>
+
+<!-- ══ INFORMATION DESK (chatbot), logic lives in main.js ══ -->
+<div class="chat-announce" id="chatAnnounce"><button class="announce-dismiss" id="announceDismiss" aria-label="Dismiss">✕</button><span class="announce-headline">Need help finding something?</span><p class="announce-body">Ask me about projects, experience, skills or how to reach Viha.</p><button class="announce-cta" id="announceCta">Ask me anything →</button></div>
+<button class="chat-toggle" id="chatToggle" aria-label="Ask me anything about Viha. Open chat"><span class="ct-icon" aria-hidden="true">?</span><span class="ct-label">Ask me anything <small>(about Viha)</small></span></button>
+<div class="chat-panel" id="chatPanel" role="dialog" aria-label="Ask me anything about Viha"><div class="chat-header"><span class="chat-header-icon" aria-hidden="true">?</span><div>Ask me anything <span class="ask-sub">(about Viha)</span><small>Projects, skills, experience, contact</small></div><button class="chat-close" id="chatClose" aria-label="Close chat">✕</button></div><div class="chat-messages" id="chatMessages"></div><div class="chat-input-row"><input class="chat-input" id="chatInput" type="text" placeholder="Ask about projects, tools, availability…" autocomplete="off" aria-label="Type your question" /><button class="chat-send" id="chatSend" aria-label="Send">↑</button></div></div>
+
+<script src="main.js"></script>
+</body>
+</html>

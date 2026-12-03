@@ -3,10 +3,10 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Work Experience: Viha Nagarkatti</title>
+  <title>Work Experience | Viha Nagarkatti</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;600;700&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&family=Roboto:ital,wght@0,400;0,500;0,700;0,900;1,400&family=Space+Grotesk:wght@500;600;700&family=Nunito:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
   <style>
     .work-hero { padding: 56px 0 48px; border-bottom: 1.5px solid var(--faint); margin-bottom: 56px; }
@@ -46,9 +46,9 @@
     .exp-card-role { font-size: 0.88rem; color: var(--mid); font-weight: 500; }
     .exp-card-period { font-family: var(--font-mono); font-size: 0.72rem; color: var(--mid); background: var(--paper); padding: 4px 10px; border-radius: var(--r-pill); border: 1px solid var(--faint); white-space: nowrap; align-self: flex-start; }
     .exp-card-body { padding: 20px 24px 24px; }
-    .exp-card-body p { font-size: 0.9rem; color: rgba(26,18,8,0.75); }
+    .exp-card-body p { font-size: 0.9rem; color: rgba(12,16,22,0.75); }
     .exp-bullets { list-style: none; margin: 12px 0; }
-    .exp-bullets li { font-size: 0.88rem; color: rgba(26,18,8,0.7); padding: 6px 0 6px 20px; position: relative; line-height: 1.5; border-bottom: 1px solid var(--faint); }
+    .exp-bullets li { font-size: 0.88rem; color: rgba(12,16,22,0.7); padding: 6px 0 6px 20px; position: relative; line-height: 1.5; border-bottom: 1px solid var(--faint); }
     .exp-bullets li:last-child { border-bottom: none; }
     .exp-bullets li::before { content: '→'; position: absolute; left: 0; color: var(--accent); font-size: 0.85rem; }
     .exp-card-cta { display: inline-block; margin-top: 16px; font-size: 0.85rem; font-weight: 700; color: var(--accent); text-decoration: none; }
@@ -56,6 +56,9 @@
 
     /* Education */
     .edu-card { display: flex; gap: 20px; padding: 20px 24px; border: 1.5px solid var(--faint); border-radius: 6px; background: var(--paper); align-items: flex-start; margin-bottom: 12px; }
+    .edu-card:has(.edu-now){border-color:#b8365a}
+    .edu-now{margin-left:auto;align-self:flex-start;flex-shrink:0;font-family:var(--font-mono);font-size:.64rem;letter-spacing:.08em;text-transform:uppercase;color:#8c2444;background:#fde6ed;border:1.5px solid #b8365a;border-radius:999px;padding:5px 11px;white-space:nowrap}
+    @media(max-width:560px){.edu-card{flex-wrap:wrap}.edu-now{margin-left:0}}
     .edu-icon { font-size: 1.8rem; flex-shrink: 0; }
     .edu-degree { font-weight: 700; font-size: 1rem; margin-bottom: 3px; }
     .edu-school { font-size: 0.88rem; color: var(--mid); }
@@ -73,20 +76,20 @@
 
 <nav class="nav">
   <div class="nav-inner">
-    <a href="index.html" class="nav-logo"><span class="nav-logo-dot"></span>Viha's Store</a>
+    <a href="index.html" class="nav-logo"><span class="nav-logo-dot"></span>Viha's Portfolio</a>
     <ul class="nav-links">
-      <li><a href="index.html">Home</a></li>
+      <li><a href="index.html?home=1">Home</a></li>
       <li><a href="projects.html">Projects</a></li>
       <li><a href="work.html" class="active">Experience</a></li>
       <li><a href="about.html">About</a></li>
-      <li><a href="mailto:vihanagarkatti@gmail.com" class="nav-cta">Say hello 👋</a></li>
+      <li><a href="mailto:vihanagarkatti@gmail.com" class="nav-cta">Contact</a></li>
     </ul>
   </div>
 </nav>
 
 <div class="page">
   <div class="work-hero fade-up">
-    <span class="eyebrow">🥫 Aisle 03: Work Experience</span>
+    <span class="eyebrow">🥫 Aisle 03, Work Experience</span>
     <h1>Where I've worked</h1>
     <p>3+ years of hands-on design experience across health tech, ed-tech, government, research, and sports. Currently pursuing my Master's in HCI at the University of Maryland. Actively seeking Summer 2027 internships in the US.</p>
     <div style="display:flex;gap:12px;margin-top:20px;flex-wrap:wrap;">
@@ -95,15 +98,40 @@
     </div>
   </div>
 
+  <!-- EDUCATION -->
+  <section class="fade-up" style="margin-bottom:56px;">
+    <h2 style="margin-bottom:24px;">Education</h2>
+    <div style="display:flex;flex-direction:column;gap:12px;">
+      <div class="edu-card">
+        <span class="edu-icon">🎓</span>
+        <div>
+          <div class="edu-degree">Master of Science in Human Computer Interaction</div>
+          <div class="edu-school">University of Maryland, College Park</div>
+          <div class="edu-year">Expected graduation: 2028 · United States</div>
+        </div>
+        <span class="edu-now">Currently studying</span>
+      </div>
+      <div class="edu-card">
+        <span class="edu-icon">🎨</span>
+        <div>
+          <div class="edu-degree">Bachelor of Design, Interaction Design</div>
+          <div class="edu-school">PES University, Bangalore</div>
+          <div class="edu-year">Graduated 2025 · Bengaluru, India</div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <div class="divider"></div>
+
   <!-- TIMELINE, in chronological order, most recent first -->
   <div class="timeline">
 
-    <!-- WAYGROUND (QUIZIZZ): clickable -->
+    <!-- WAYGROUND (QUIZIZZ), clickable -->
     <div class="timeline-item current fade-up">
       <a href="exp-wayground.html" class="exp-card">
         <div class="exp-card-header">
           <div>
-            <span class="exp-card-icon">🎓</span>
+            <span class="exp-card-icon">📚</span>
             <div class="exp-card-company">Wayground <span style="font-size:0.75rem;font-weight:400;color:var(--mid);">(formerly Quizizz)</span></div>
             <div class="exp-card-role">Instructional Designer Consultant</div>
           </div>
@@ -127,7 +155,7 @@
       </a>
     </div>
 
-    <!-- PHARMEASY: clickable -->
+    <!-- PHARMEASY, clickable -->
     <div class="timeline-item fade-up">
       <a href="exp-pharmeasy.html" class="exp-card">
         <div class="exp-card-header">
@@ -157,7 +185,7 @@
       </a>
     </div>
 
-    <!-- IISc: clickable -->
+    <!-- IISc, clickable -->
     <div class="timeline-item fade-up">
       <a href="exp-iisc.html" class="exp-card">
         <div class="exp-card-header">
@@ -169,11 +197,11 @@
           <span class="exp-card-period">Oct 2024 – May 2025 · 7 months</span>
         </div>
         <div class="exp-card-body">
-          <p>Interned under Dr. Vishal Singh to design a 120+ page coffee table book for the department's Silver Jubilee: 25 years of history across 5 thematic chapters, from archival research to print-ready delivery.</p>
+          <p>Interned under Dr. Vishal Singh to design a 120+ page coffee table book for the department's Silver Jubilee, 25 years of history across 5 thematic chapters, from archival research to print-ready delivery.</p>
           <ul class="exp-bullets">
             <li>Researched 25 years of departmental history and coordinated content from dozens of faculty and alumni contributors</li>
             <li>Designed the full visual system, typography, grid, and layout, across 120+ pages balancing academic rigour with accessible appeal</li>
-            <li>Delivered print-ready files with correct bleed, CMYK conversion, and font embedding: first hands-on print production experience</li>
+            <li>Delivered print-ready files with correct bleed, CMYK conversion, and font embedding, first hands-on print production experience</li>
           </ul>
           <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:12px;">
             <span class="tag tag-soft">Editorial Design</span>
@@ -186,7 +214,7 @@
       </a>
     </div>
 
-    <!-- NUAVA: clickable -->
+    <!-- NUAVA, clickable -->
     <div class="timeline-item fade-up">
       <a href="exp-nuava.html" class="exp-card">
         <div class="exp-card-header">
@@ -195,7 +223,7 @@
             <div class="exp-card-company">Nuava</div>
             <div class="exp-card-role">UI/UX Designer · Sole Designer</div>
           </div>
-          <span class="exp-card-period">Jun 2024 – Jul 2024 · 2 months</span>
+          <span class="exp-card-period">Jun 2023 – Jul 2023</span>
         </div>
         <div class="exp-card-body">
           <p>Sole designer on a 0→1 sports management web app for school coaches, replacing spreadsheet and WhatsApp workflows with fixture scheduling, tournament brackets, and student performance dashboards.</p>
@@ -215,7 +243,7 @@
       </a>
     </div>
 
-    <!-- DIGITAL INDIA CORP: clickable -->
+    <!-- DIGITAL INDIA CORP, clickable -->
     <div class="timeline-item fade-up">
       <a href="exp-digitalindia.html" class="exp-card">
         <div class="exp-card-header">
@@ -227,7 +255,7 @@
           <span class="exp-card-period">May 2022 – Jul 2022 · 3 months</span>
         </div>
         <div class="exp-card-body">
-          <p>Worked with the Head of UX Design in a 3-person team designing Poshan Tracker: a national nutrition-tracking app for frontline Anganwadi health workers, across web and Android.</p>
+          <p>Worked with the Head of UX Design in a 3-person team designing Poshan Tracker, a national nutrition-tracking app for frontline Anganwadi health workers, across web and Android.</p>
           <ul class="exp-bullets">
             <li>Designed accessibility-first interfaces for users with varying digital literacy operating in low-connectivity rural field conditions</li>
             <li>Streamlined field-data entry workflows for child growth and nutrition monitoring, reducing steps for routines repeated dozens of times per day</li>
@@ -244,7 +272,7 @@
       </a>
     </div>
 
-    <!-- TRIPPLECROCHET: no deep-dive -->
+    <!-- TRIPPLECROCHET, no deep-dive -->
     <div class="timeline-item fade-up">
       <div class="exp-card">
         <div class="exp-card-header">
@@ -267,30 +295,6 @@
     </div>
 
   </div><!-- /timeline -->
-
-  <!-- EDUCATION -->
-  <div class="divider"></div>
-  <section class="fade-up" style="margin-bottom:56px;">
-    <h2 style="margin-bottom:24px;">Education</h2>
-    <div style="display:flex;flex-direction:column;gap:12px;">
-      <div class="edu-card">
-        <span class="edu-icon">🎓</span>
-        <div>
-          <div class="edu-degree">Master of Science, Human Computer Interaction</div>
-          <div class="edu-school">University of Maryland, College Park</div>
-          <div class="edu-year">Expected graduation: 2028 · United States</div>
-        </div>
-      </div>
-      <div class="edu-card">
-        <span class="edu-icon">🎨</span>
-        <div>
-          <div class="edu-degree">Bachelor of Design, Interaction Design</div>
-          <div class="edu-school">PES University, Bengaluru</div>
-          <div class="edu-year">Graduated 2025 · Bengaluru, India</div>
-        </div>
-      </div>
-    </div>
-  </section>
 
   <!-- SKILLS -->
   <section class="fade-up" style="margin-bottom:64px;">
@@ -342,7 +346,7 @@
   <div style="text-align:center;padding:48px 0 32px;border-top:1.5px solid var(--faint);" class="fade-up">
     <span style="font-family:var(--font-hand);font-size:1.1rem;color:var(--accent);display:block;margin-bottom:8px;">Looking for your next hire?</span>
     <h2 style="margin-bottom:16px;">Let's talk.</h2>
-    <p style="color:var(--mid);max-width:460px;margin:0 auto 24px;">Seeking Summer 2027 product design internships in the US.<br> Master's student at the University of Maryland.</p>
+    <p style="color:var(--mid);max-width:420px;margin:0 auto 24px;">Seeking Summer 2027 product design internships in the US. Master's student at the University of Maryland. Target companies include Google, Meta, Figma, Airbnb, and more.</p>
     <div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap;">
       <a href="mailto:vihanagarkatti@gmail.com" class="btn btn-accent">Email me</a>
       <a href="https://www.linkedin.com/in/viha-nagarkatti-382a371a8" target="_blank" class="btn">LinkedIn</a>
@@ -353,7 +357,7 @@
 
 <footer class="footer">
   <div class="footer-inner">
-    <div class="footer-left">Viha Nagarkatti 🛒</div>
+    <div class="footer-left">Viha Nagarkatti</div>
     <ul class="footer-links">
       <li><a href="https://www.linkedin.com/in/viha-nagarkatti-382a371a8" target="_blank">LinkedIn</a></li>
       <li><a href="mailto:vihanagarkatti@gmail.com">Email</a></li>
@@ -362,9 +366,10 @@
   </div>
 </footer>
 
-<div class="chat-announce" id="chatAnnounce"><button class="announce-dismiss" id="announceDismiss">✕</button><span class="announce-headline">🥫 Work Experience</span><p class="announce-body">Want to know more about Viha's roles?</p><button class="announce-cta" id="announceCta">ask us →</button></div>
-<button class="chat-toggle" id="chatToggle">🛒</button>
-<div class="chat-panel" id="chatPanel"><div class="chat-header"><span class="chat-header-icon">🧾</span><span>Store Assistant</span><button class="chat-close" id="chatClose">✕</button></div><div class="chat-messages" id="chatMessages"></div><div class="chat-input-row"><input class="chat-input" id="chatInput" type="text" placeholder="type something…" autocomplete="off" /><button class="chat-send" id="chatSend">↑</button></div></div>
+<!-- ══ INFORMATION DESK (chatbot), logic lives in main.js ══ -->
+<div class="chat-announce" id="chatAnnounce"><button class="announce-dismiss" id="announceDismiss" aria-label="Dismiss">✕</button><span class="announce-headline">Need help finding something?</span><p class="announce-body">Ask me about projects, experience, skills or how to reach Viha.</p><button class="announce-cta" id="announceCta">Ask me anything →</button></div>
+<button class="chat-toggle" id="chatToggle" aria-label="Ask me anything about Viha. Open chat"><span class="ct-icon" aria-hidden="true">?</span><span class="ct-label">Ask me anything <small>(about Viha)</small></span></button>
+<div class="chat-panel" id="chatPanel" role="dialog" aria-label="Ask me anything about Viha"><div class="chat-header"><span class="chat-header-icon" aria-hidden="true">?</span><div>Ask me anything <span class="ask-sub">(about Viha)</span><small>Projects, skills, experience, contact</small></div><button class="chat-close" id="chatClose" aria-label="Close chat">✕</button></div><div class="chat-messages" id="chatMessages"></div><div class="chat-input-row"><input class="chat-input" id="chatInput" type="text" placeholder="Ask about projects, tools, availability…" autocomplete="off" aria-label="Type your question" /><button class="chat-send" id="chatSend" aria-label="Send">↑</button></div></div>
 
 <script src="main.js"></script>
 </body>

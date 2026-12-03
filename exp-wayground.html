@@ -3,13 +3,13 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Wayground (Quizizz): Viha Nagarkatti</title>
+  <title>Wayground (Quizizz) | Viha Nagarkatti</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;600;700&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&family=Roboto:ital,wght@0,400;0,500;0,700;0,900;1,400&family=Space+Grotesk:wght@500;600;700&family=Nunito:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
   <style>
-    :root { --exp-accent: #7C3AED; --exp-bg: #F3EFFF; }
+    :root { --exp-accent: #7C3AED; --exp-bg: #f3efff; }
 
     .contribution-block { margin-bottom: 56px; }
     .contribution-num {
@@ -22,11 +22,11 @@
       margin-bottom: 6px;
     }
     .contribution-block h2 { margin-bottom: 12px; }
-    .contribution-block > p { color: rgba(26,18,8,0.72); font-size: 0.95rem; line-height: 1.7; margin-bottom: 20px; }
+    .contribution-block > p { color: rgba(12,16,22,0.72); font-size: 0.95rem; line-height: 1.7; margin-bottom: 20px; }
 
     .sub-contribution { border-left: 2px solid var(--faint); padding-left: 20px; margin: 20px 0; }
     .sub-contribution h4 { font-size: 0.9rem; font-weight: 700; margin-bottom: 6px; }
-    .sub-contribution p { font-size: 0.88rem; color: rgba(26,18,8,0.68); line-height: 1.65; margin: 0; }
+    .sub-contribution p { font-size: 0.88rem; color: rgba(12,16,22,0.68); line-height: 1.65; margin: 0; }
     .sub-contribution + .sub-contribution { margin-top: 18px; }
 
     .impact-callout {
@@ -45,7 +45,7 @@
       margin-bottom: 8px;
       display: block;
     }
-    .impact-callout p { font-size: 0.88rem; color: rgba(26,18,8,0.72); margin: 0; line-height: 1.6; }
+    .impact-callout p { font-size: 0.88rem; color: rgba(12,16,22,0.72); margin: 0; line-height: 1.6; }
 
     .learnings-grid {
       display: grid;
@@ -61,7 +61,7 @@
     /* placeholder for screenshots you'll add later */
     .placeholder-block {
       background: var(--shelf-bg);
-      border: 1.5px dashed rgba(26,18,8,.18);
+      border: 1.5px dashed rgba(12,16,22,.18);
       border-radius: 6px;
       padding: 40px 24px;
       display: flex;
@@ -73,8 +73,8 @@
       margin: 24px 0;
       min-height: 200px;
     }
-    .placeholder-block p { font-size: 0.82rem; color: rgba(26,18,8,.38); margin: 0; line-height: 1.5; }
-    .placeholder-block code { font-size: 0.72rem; color: rgba(26,18,8,.45); background: var(--faint); padding: 4px 10px; border-radius: 4px; }
+    .placeholder-block p { font-size: 0.82rem; color: rgba(12,16,22,.38); margin: 0; line-height: 1.5; }
+    .placeholder-block code { font-size: 0.72rem; color: rgba(12,16,22,.45); background: var(--faint); padding: 4px 10px; border-radius: 4px; }
 
     /* company context info cards */
     .context-pills {
@@ -92,25 +92,114 @@
     .context-pill-label {
       font-family: var(--font-mono);
       font-size: 0.62rem;
-      color: rgba(26,18,8,0.4);
+      color: rgba(12,16,22,0.4);
       text-transform: uppercase;
       letter-spacing: 0.08em;
       margin-bottom: 2px;
     }
     .context-pill-value { font-size: 0.82rem; font-weight: 600; }
+    /* ── Round 13: visual case-study system ── */
+    .wg-sec{margin:0 0 84px}
+    .wg-sec>.k{font-family:var(--font-mono);font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;color:var(--exp-accent);display:block;margin-bottom:8px}
+    .wg-sec h2{font-size:clamp(1.5rem,3.2vw,2.2rem);line-height:1.15;margin:0 0 12px;max-width:22ch}
+    .wg-sec>.lede{font-size:1rem;line-height:1.65;color:rgba(12,16,22,.72);max-width:60ch;margin:0 0 28px}
+    .wg-fig{margin:0 0 20px;border-radius:14px;overflow:hidden;background:#0b0c0d;border:1px solid rgba(12,16,22,.12)}
+    .wg-fig img{display:block;width:100%;height:auto}
+    .wg-fig figcaption{background:#fff;padding:12px 16px;font-size:.82rem;line-height:1.5;color:rgba(12,16,22,.68);border-top:1px solid rgba(12,16,22,.08)}
+    .wg-fig figcaption b{color:var(--ink,#0c1016)}
+    .wg-two{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+    .wg-two .wg-fig{margin:0}
+    .wg-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px}
+    .wg-card{background:#fff;border:1.5px solid rgba(12,16,22,.1);border-radius:14px;padding:20px}
+    .wg-card .ic{display:grid;place-items:center;width:38px;height:38px;border-radius:10px;background:var(--exp-bg);color:var(--exp-accent);font-weight:700;margin-bottom:12px;font-family:var(--font-mono);font-size:.85rem}
+    .wg-card h4{font-size:.95rem;margin:0 0 6px}
+    .wg-card p{font-size:.84rem;line-height:1.55;color:rgba(12,16,22,.66);margin:0}
+    .wg-quote{border-left:3px solid var(--exp-accent);background:var(--exp-bg);border-radius:0 12px 12px 0;padding:18px 22px;margin:0 0 14px;font-size:1.02rem;line-height:1.55}
+    .wg-quote small{display:block;margin-top:6px;font-family:var(--font-mono);font-size:.68rem;letter-spacing:.08em;text-transform:uppercase;color:rgba(12,16,22,.5)}
+    /* retry ladder diagram */
+    .ladder{display:flex;align-items:stretch;gap:0;flex-wrap:wrap;background:#fff;border:1.5px solid rgba(12,16,22,.1);border-radius:16px;padding:22px;overflow:hidden}
+    .ladder .st{flex:1 1 150px;min-width:140px;padding:6px 14px;position:relative}
+    .ladder .st+.st::before{content:"→";position:absolute;left:-10px;top:14px;color:var(--exp-accent);font-weight:700}
+    .ladder .n{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--exp-accent);color:#fff;font-family:var(--font-mono);font-size:.8rem;margin-bottom:8px}
+    .ladder .n.ok{background:#264784}.ladder .n.no{background:#8f2230}
+    .ladder b{display:block;font-size:.9rem;margin-bottom:4px}
+    .ladder span{font-size:.8rem;line-height:1.5;color:rgba(12,16,22,.64)}
+    /* decisions */
+    .dec{display:grid;grid-template-columns:1.1fr 1fr;gap:28px;align-items:center;margin:0 0 56px}
+    .dec:nth-of-type(even) .dec-vis{order:2}
+    .dec-vis .wg-fig{margin:0}
+    .dec-txt .n{font-family:var(--font-mono);font-size:.7rem;letter-spacing:.1em;color:var(--exp-accent);text-transform:uppercase}
+    .dec-txt h3{font-size:1.3rem;line-height:1.25;margin:6px 0 12px}
+    .dec-txt dl{margin:0;display:grid;gap:10px}
+    .dec-txt dt{font-family:var(--font-mono);font-size:.64rem;letter-spacing:.1em;text-transform:uppercase;color:rgba(12,16,22,.45)}
+    .dec-txt dd{margin:2px 0 0;font-size:.9rem;line-height:1.55;color:rgba(12,16,22,.78)}
+    .pitched{display:flex;align-items:center;gap:14px;margin:6px 0 34px;color:var(--exp-accent)}
+    .pitched::before,.pitched::after{content:"";flex:1;border-top:2px dotted rgba(124,58,237,.45)}
+    .pitched span{font-family:var(--font-mono);font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;white-space:nowrap}
+    /* practice sheet concept */
+    .sheet{display:grid;grid-template-columns:1fr 1fr 1fr;gap:14px;align-items:stretch}
+    .sheet>div{background:#fff;border:1.5px solid rgba(12,16,22,.1);border-radius:14px;padding:18px}
+    .sheet .tt{font-family:var(--font-mono);font-size:.66rem;letter-spacing:.1em;text-transform:uppercase;color:var(--exp-accent);margin-bottom:10px;display:block}
+    .sheet .chip{display:inline-block;margin:0 6px 6px 0;padding:6px 10px;border-radius:999px;background:var(--exp-bg);border:1px solid rgba(124,58,237,.25);font-size:.8rem}
+    .sheet .chip.on{background:var(--exp-accent);color:#fff}
+    .sheet .note{background:#eef2f7;border:1px solid #f1e3a0;border-radius:8px;padding:10px 12px;font-family:'Caveat',cursive;font-size:1.15rem;line-height:1.2;margin-bottom:8px;transform:rotate(-1deg)}
+    .sheet .bar{height:8px;border-radius:99px;background:rgba(12,16,22,.08);margin:10px 0 4px;overflow:hidden}.sheet .bar i{display:block;height:100%;width:62%;background:var(--exp-accent)}
+    .sheet small{font-size:.76rem;color:rgba(12,16,22,.55)}
+    .wg-add{border:1.5px dashed rgba(12,16,22,.25);border-radius:12px;padding:14px 18px;font-size:.82rem;color:rgba(12,16,22,.5);margin-top:14px}
+    .wg-impact{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+    .wg-impact .wg-card h4{font-size:1.05rem}
+    /* Role band as a product-label strip: four fields + a simple barcode */
+    .wg-roleband{display:grid;grid-template-columns:repeat(4,minmax(0,1fr)) minmax(120px,.7fr);margin:26px 0 0;background:#fff;border:1.5px solid #0c1016;border-radius:8px;overflow:hidden}
+    .wg-roleband > div{padding:14px 16px;border-right:1.5px dashed rgba(12,16,22,.28);min-width:0}
+    .wg-roleband small{display:block;font-family:var(--font-mono);font-size:.6rem;letter-spacing:.1em;text-transform:uppercase;color:rgba(12,16,22,.5);margin-bottom:4px}
+    .wg-roleband b{font-size:.88rem;line-height:1.3;display:block}
+    .wg-roleband .wg-bc{border-right:0;display:flex;flex-direction:column;justify-content:center;gap:5px;background:rgba(124,58,237,.05)}
+    .wg-roleband .wg-bars{height:34px;background:repeating-linear-gradient(90deg,#0c1016 0 2px,transparent 2px 4px,#0c1016 4px 5px,transparent 5px 8px,#0c1016 8px 11px,transparent 11px 13px,#0c1016 13px 14px,transparent 14px 17px)}
+    .wg-roleband .wg-code{font-family:'DM Mono',monospace;font-size:.58rem;letter-spacing:.22em;text-align:center;color:rgba(12,16,22,.6)}
+    @media(max-width:820px){.wg-roleband{grid-template-columns:repeat(2,minmax(0,1fr))}.wg-roleband > div{border-bottom:1.5px dashed rgba(12,16,22,.28)}.wg-roleband > div:nth-child(2n){border-right:0}.wg-roleband .wg-bc{grid-column:1/-1;border-bottom:0}}
+    @media(max-width:820px){.dec{grid-template-columns:1fr;gap:16px}.dec:nth-of-type(even) .dec-vis{order:0}.wg-two,.sheet{grid-template-columns:1fr}.ladder .st+.st::before{display:none}.ladder .st{flex-basis:100%;border-top:1px solid rgba(12,16,22,.08)}.ladder .st:first-child{border-top:0}}
+    .team{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;position:relative}
+    .team .wg-card{border-top:3px solid var(--exp-accent)}
+    .team .wg-card em{display:block;font-style:normal;font-family:var(--font-mono);font-size:.64rem;letter-spacing:.1em;text-transform:uppercase;color:rgba(12,16,22,.45);margin-top:10px}
+    .team-me{margin:0 0 14px;padding:14px 18px;border-radius:12px;background:var(--exp-accent);color:#fff;font-size:.92rem;line-height:1.5}
+    .grow{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+    .grow .g{border-radius:14px;padding:12px;min-height:240px;display:flex;flex-direction:column;gap:8px;color:#fff;position:relative;overflow:hidden}
+    .grow .gl{font-family:var(--font-mono);font-size:.62rem;letter-spacing:.08em;text-transform:uppercase;opacity:.9}
+    .grow .gb{display:block;height:44px;background:rgba(0,0,0,.45)}
+    .grow .gb.a{background:#3664b9;box-shadow:0 0 0 3px #fff inset}
+    .grow .gs{margin-top:auto;font-weight:700;font-size:.95rem}
+    .grow .g5{background:linear-gradient(#5ec0e0,#3a5484);border-radius:22px}.grow .g5 .gb{border-radius:16px;height:52px}
+    .grow .g7{background:linear-gradient(#2f6177,#283753);border-radius:14px}.grow .g7 .gb{border-radius:10px}
+    .grow .g10{background:linear-gradient(#1b2530,#101820);border-radius:8px;border:1px solid #34d08c55}.grow .g10 .gb{border-radius:4px;height:34px}.grow .g10 .gs{color:#3664b9;font-family:var(--font-mono);font-size:.8rem}
+    .mock{position:relative;border-radius:16px;overflow:hidden;padding:26px 20px;background:#0b0c0d}
+    .mk-bg{position:absolute;inset:0;background:linear-gradient(#5ec0e0 0,#2f6177 28%,#283753 70%,#1d273a)}
+    .mk-card{position:relative;background:#fff;background-image:linear-gradient(#cfd9e8 1px,transparent 1px),linear-gradient(90deg,#cfd9e8 1px,transparent 1px);background-size:22px 22px;border-radius:14px;padding:18px;box-shadow:0 14px 34px rgba(0,0,0,.3)}
+    .mk-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px}
+    .mk-logo{font-weight:700;color:#4a1550;font-size:1.05rem;display:flex;align-items:center;gap:8px}
+    .mk-logo i{width:18px;height:12px;border-radius:2px;background:linear-gradient(#3664b9 0 33%,#3b82f6 33% 66%,#4a1550 66%)}
+    .mk-head small{color:rgba(12,16,22,.55);font-size:.74rem}
+    .mk-add{border:1.5px dashed #3b82f6;border-radius:10px;padding:10px 12px;color:#2563eb;font-size:.84rem;background:#f4f7ff;margin-bottom:12px}
+    .mk-add span{font-weight:700;margin-right:6px}
+    .mk-list{list-style:none;margin:0 0 14px;padding:0;display:grid;gap:8px}
+    .mk-list li{background:#fff;border:1.5px solid #c9d4f5;border-radius:10px;padding:10px 12px}
+    .mk-list li.done{border-color:#3664b9}
+    .mk-list b{font-size:.86rem;font-weight:600;display:block}
+    .mk-list .bar{height:7px;border-radius:99px;background:#e6ebfa;margin:7px 0 4px;overflow:hidden}.mk-list .bar i{display:block;height:100%;background:#3b82f6}.mk-list li.done .bar i{background:#3664b9}
+    .mk-list small{font-size:.72rem;color:rgba(12,16,22,.55)}
+    .mk-cta{background:#3664b9;border:3px solid #fff;border-radius:12px;text-align:center;padding:12px;font-weight:700;color:#0b1527;font-size:.9rem;box-shadow:0 0 0 1px #3664b9}
   </style>
 </head>
 <body>
 
 <nav class="nav">
   <div class="nav-inner">
-    <a href="index.html" class="nav-logo"><span class="nav-logo-dot"></span>Viha's Store</a>
+    <a href="index.html" class="nav-logo"><span class="nav-logo-dot"></span>Viha's Portfolio</a>
     <ul class="nav-links">
-      <li><a href="index.html">Home</a></li>
+      <li><a href="index.html?home=1">Home</a></li>
       <li><a href="projects.html">Projects</a></li>
       <li><a href="work.html" class="active">Experience</a></li>
       <li><a href="about.html">About</a></li>
-      <li><a href="mailto:vihanagarkatti@gmail.com" class="nav-cta">Say hello 👋</a></li>
+      <li><a href="mailto:vihanagarkatti@gmail.com" class="nav-cta">Contact</a></li>
     </ul>
   </div>
 </nav>
@@ -121,191 +210,185 @@
     Back to experience
   </a>
 
+
   <!-- ── HERO ── -->
   <header class="cs-hero fade-up">
     <div class="cs-meta">
-      <span class="tag tag-soft" style="background:#F3EFFF;color:#7C3AED;border-color:#7C3AED;">Instructional Designer</span>
+      <span class="tag tag-soft" style="background:#f3efff;color:#7C3AED;border-color:#7C3AED;">Instructional Design Consultant</span>
       <span class="tag tag-outline">Ed-Tech</span>
-      <span class="tag tag-soft">UX Strategy</span>
-      <span class="tag tag-soft">Learning Experience</span>
+      <span class="tag tag-soft">Learning UX</span>
+      <span class="tag tag-soft">Gamification</span>
     </div>
     <h1 class="cs-title">Wayground <span style="font-size:clamp(1rem,2vw,1.4rem);font-weight:400;color:var(--mid);">(formerly Quizizz)</span></h1>
-    <p class="cs-subtitle">Consulted as an Instructional Designer at Wayground, an ed-tech platform used by millions of teachers and students worldwide. Applied UX research, design thinking, and instructional design principles to improve how learners engage with content on the platform, with K-12 students as the primary user group, designing for shorter attention spans, developing reading levels, and engagement that motivates without patronising.</p>
-
-    <div class="cs-stats">
-      <div class="cs-stat">
-        <span class="cs-stat-num" style="color:#7C3AED;">Ed-Tech</span>
-        <span class="cs-stat-label">platform used by teachers and students globally</span>
-      </div>
-      <div class="cs-stat">
-        <span class="cs-stat-num" style="color:#7C3AED;">UX +</span>
-        <span class="cs-stat-label">instructional design: where learning science meets product thinking</span>
-      </div>
-      <div class="cs-stat">
-        <span class="cs-stat-num" style="color:#7C3AED;">Cross</span>
-        <span class="cs-stat-label">functional collaboration with product and content teams</span>
-      </div>
-      <div class="cs-stat">
-        <span class="cs-stat-num" style="color:#7C3AED;">5 mo</span>
-        <span class="cs-stat-label">Aug – Dec 2025 · Consultant</span>
-      </div>
-    </div>
-
-    <!-- company context -->
-    <div class="cs-img-block" style="background:#F3EFFF;">
-      <div style="padding:28px 24px;display:flex;gap:24px;align-items:flex-start;flex-wrap:wrap;">
-        <div style="flex:1;min-width:220px;">
-          <p style="font-family:var(--font-mono);font-size:0.68rem;color:#7C3AED;letter-spacing:0.08em;text-transform:uppercase;margin-bottom:10px;">About Wayground</p>
-          <p style="font-size:0.88rem;color:rgba(26,18,8,0.7);line-height:1.6;margin:0;">Wayground (formerly Quizizz) is a game-based learning platform used by over 50 million teachers and students in 150+ countries. The platform blends gamification with content delivery to make learning engaging, and the design of that learning experience matters as much as the content itself.</p>
-        </div>
-        <div class="context-pills">
-          <div class="context-pill">
-            <div class="context-pill-label">Sector</div>
-            <div class="context-pill-value">Ed-Tech · B2B2C</div>
-          </div>
-          <div class="context-pill">
-            <div class="context-pill-label">Platform</div>
-            <div class="context-pill-value">Web · Mobile</div>
-          </div>
-          <div class="context-pill">
-            <div class="context-pill-label">Users</div>
-            <div class="context-pill-value">Teachers + Students</div>
-          </div>
-        </div>
-      </div>
-      <p class="cs-img-caption">Wayground (formerly Quizizz) · Instructional Designer Consultant · Aug – Dec 2025</p>
+    <p class="cs-subtitle">Designing a math experience where a wrong answer isn't the end. I shaped step-by-step guidance for Grade 5–6 algebra so students who struggle stay motivated and feel supported at every step.</p>
+    <div class="label-strip" style="--ls:#7C3AED">
+      <div><small>Role</small><b>Instructional Design Consultant</b></div>
+      <div><small>Focus</small><b>Grade 5–6 algebra, elementary fractions</b></div>
+      <div><small>Approach</small><b>UX principles + learning science</b></div>
+      <div><small>When</small><b>Aug – Dec 2025</b></div>
+      <div class="ls-bc" aria-hidden="true"><div class="ls-bars"></div><div class="ls-code">WG · 2025</div></div>
     </div>
   </header>
 
-  <!-- ── BODY ── -->
   <div class="cs-body">
 
-    <!-- CONTEXT -->
-    <div class="cs-section fade-up">
-      <span class="cs-section-label">00 · Context</span>
-      <h2>Why instructional design is a UX problem</h2>
-      <div class="two-col">
-        <p>Instructional design and UX design share the same fundamental question: <em>how do people actually experience and process what we've built for them?</em> In a learning platform, a poorly structured content flow isn't just frustrating. It actively undermines the transfer of knowledge. Cognitive overload, lack of clear progression, and misaligned feedback loops all produce the same outcome: learners disengage.</p>
-        <p>At Wayground, I brought a UX research lens to instructional design decisions, treating learner behaviour as data, and content structure as an interface to be designed and iterated on, not just written.</p>
-        <p>The added layer here: the primary end users were kids. Designing UX for a K-12 audience isn't just "the same principles, simpler UI"; it meant researching attention span limits, age-appropriate reading levels, and motivation patterns that look different from adult learners, then translating those findings into instructional decisions the content team could actually act on.</p>
+    <!-- 01 PROBLEM -->
+    <section class="wg-sec fade-up">
+      <span class="k">01 · The problem</span>
+      <h2>Struggling students don't need the answer. They need a way back in.</h2>
+      <p class="lede">Teachers in American schools use Wayground to give students practice. For a student who struggles with math, one wrong answer can turn into giving up. The challenge: keep the game fun, and make the second and third try feel possible.</p>
+      <div class="wg-cards">
+        <div class="wg-card"><div class="ic">!</div><h4>Fail once, disengage</h4><p>A wrong answer with no support quietly teaches "I'm bad at math."</p></div>
+        <div class="wg-card"><div class="ic">↺</div><h4>Retry needs scaffolding</h4><p>Repeating the same question with the same difficulty doesn't help.</p></div>
+        <div class="wg-card"><div class="ic">★</div><h4>Fun can't be the casualty</h4><p>Guidance had to stay inside a gamified, visual experience.</p></div>
       </div>
-    </div>
+    </section>
 
-    <!-- CONTRIBUTION 1 -->
-    <div class="contribution-block fade-up">
-      <span class="contribution-num">Contribution 01</span>
-      <h2>UX Research on Learner Behaviour</h2>
-      <p>Before proposing any instructional frameworks, I studied how learners actually interacted with the platform, looking at where they dropped off, which content formats held attention, and what friction existed in the learning flow. That research surfaced two concepts I designed to give students more ownership over how they revisit material.</p>
-
-      <div class="sub-contribution">
-        <h4>Concept 1: Smart revision sheets</h4>
-        <p>When students flag a question during a quiz, Wayground auto-compiles those questions into a focused revision sheet after the session. Rather than retaking an entire quiz, students review only the concepts they genuinely struggled with, organised by difficulty, topic tag, and wrong-answer pattern. A targeted, zero-friction way to close knowledge gaps.</p>
+    <!-- 02 RESEARCH -->
+    <section class="wg-sec fade-up">
+      <span class="k">02 · Research</span>
+      <h2>I watched how students actually got stuck.</h2>
+      <p class="lede">Three lenses, each answering a different question. Teachers showed me the classroom, recordings showed me the student, competitors showed me the market.</p>
+      <div class="wg-cards">
+        <div class="wg-card"><div class="ic">8–10</div><h4>Teacher interviews</h4><p>As a junior designer I sat in on interviews with 8–10 teachers. Listening in on those conversations showed me how they use the platform with real classrooms.</p></div>
+        <div class="wg-card"><div class="ic">02</div><h4>Usability test recordings</h4><p>Watched videos of students using the product to see where they hesitated, guessed or quit.</p></div>
+        <div class="wg-card"><div class="ic">03</div><h4>Competitor analysis</h4><p>Reviewed other ed-tech platforms that teach similar subjects in a gamified way.</p></div>
       </div>
-      <div class="sub-contribution">
-        <h4>Concept 2: My study shelf</h4>
-        <p>A personal, persistent shelf where students can save specific sub-topics mid-quiz or from their results screen to revisit at a time that suits them. Each saved topic tracks progress, so students build a self-directed revision queue, not a teacher-assigned task list, that grows with their own pace and curiosity.</p>
-      </div>
+    </section>
 
-      <div class="cs-img-block">
-        <img src="assets/wayground/wayground-concepts.png" alt="Smart revision sheets and My study shelf concept screens" />
-        <p class="cs-img-caption">Concept exploration: smart revision sheets and my study shelf</p>
+    <!-- 03 INSIGHTS -->
+    <section class="wg-sec fade-up">
+      <span class="k">03 · What I learned</span>
+      <h2>Three insights that shaped the design.</h2>
+      <div class="wg-cards">
+        <div class="wg-card"><div class="ic">1</div><h4>Motivation breaks before understanding does</h4><p>Students who miss the first try need encouragement and a smaller next step, not a harsher question.</p></div>
+        <div class="wg-card"><div class="ic">2</div><h4>Students want a hand to hold</h4><p>Guidance works best when it breaks the problem down and keeps the original question in view.</p></div>
+        <div class="wg-card"><div class="ic">3</div><h4>Students already make revision lists</h4><p>Before exams they write down the concepts they're shaky on and come back to them.</p></div>
       </div>
+    </section>
 
-      <div class="impact-callout">
-        <span class="impact-callout-label">Combined impact</span>
-        <p>Together, these features shift students from passive quiz-takers to active learners who self-identify gaps and return to them with intention, a meaningful improvement to retention and metacognitive awareness, especially in exam prep contexts.</p>
+    <!-- 04 SYSTEM -->
+    <section class="wg-sec fade-up">
+      <span class="k">04 · The design</span>
+      <h2>Two more chances, each one simpler.</h2>
+      <p class="lede">If a student doesn't get it on the first try, they get up to two more, and each is scaffolded. Guidance appears beside the original question, as a "StepGuide" that turns the problem into a climb.</p>
+      <div class="ladder" role="img" aria-label="Flow: question, first try, miss, simplified step guide, second chance, success">
+        <div class="st"><span class="n">1</span><b>Question</b><span>Gamified, original problem.</span></div>
+        <div class="st"><span class="n no">✕</span><b>Miss</b><span>Encouraged, not penalised.</span></div>
+        <div class="st"><span class="n">2</span><b>StepGuide</b><span>Problem broken into small, visual steps.</span></div>
+        <div class="st"><span class="n">3</span><b>Simpler retry</b><span>Lower load, same concept.</span></div>
+        <div class="st"><span class="n ok">✓</span><b>Understood</b><span>Confidence rebuilt.</span></div>
       </div>
-    </div>
+    </section>
 
-    <div class="divider" style="margin:40px 0;"></div>
+    <!-- 05 DECISIONS -->
+    <section class="wg-sec fade-up">
+      <span class="k">05 · Small decisions</span>
+      <h2>The details that made it work.</h2>
 
-    <!-- CONTRIBUTION 2 -->
-    <div class="contribution-block fade-up">
-      <span class="contribution-num">Contribution 02</span>
-      <h2>Instructional Framework Design</h2>
-      <p>Designed instructional frameworks that balanced established learning science principles (spaced repetition, retrieval practice, worked examples) with the practical constraints of a gamified platform, where engagement mechanics and learning outcomes can easily pull in opposite directions.</p>
-
-      <div class="sub-contribution">
-        <h4>Learning sequence architecture</h4>
-        <p>Structured content sequences with clear learning progressions, ensuring each unit built on prior knowledge, introduced challenge at the right gradient, and gave learners enough context before asking them to apply what they'd learned. Applied principles like the worked example effect and cognitive load theory to reduce unnecessary complexity in early stages.</p>
-      </div>
-      <div class="sub-contribution">
-        <h4>Feedback loop design</h4>
-        <p>Redesigned how learners received feedback on incorrect answers, moving from binary right/wrong to explanatory feedback that addressed the likely misconception behind the error. This is a known instructional intervention for improving long-term retention, not just in-session performance.</p>
-      </div>
-      <div class="sub-contribution">
-        <h4>Accessibility in instructional content</h4>
-        <p>Ensured instructional content met accessibility standards, reviewing reading level, visual presentation, and content structure for learners with varying literacy and attention profiles. Flagged content that relied too heavily on visual-only cues or assumed prior knowledge that wasn't established in the sequence.</p>
-      </div>
-
-      <div class="cs-img-block">
-        <img src="assets/wayground/wayground-subtopics-collage.png" alt="StepGuide walkthroughs breaking down subtopics: vertex form, polynomial simplification, and rounding" />
-        <p class="cs-img-caption">A sample of subtopics I broke down step-by-step: quadratic vertex form, polynomial simplification, rounding rules</p>
+      <div class="dec">
+        <div class="dec-vis"><figure class="wg-fig"><img src="assets/wayground/bar-model.jpg" alt="Muffins shared among three friends, then a bar model" loading="lazy" /></figure></div>
+        <div class="dec-txt"><span class="n">Decision 01</span><h3>Show it before you write it</h3>
+          <dl><div><dt>Choice</dt><dd>Turn "9 burgers among 3 friends" into a picture and a bar model before asking for an equation.</dd></div>
+          <div><dt>Why</dt><dd>Struggling students get lost in abstraction. A concrete image makes the operator visible.</dd></div></dl></div>
       </div>
 
-      <div class="impact-callout">
-        <span class="impact-callout-label">Impact</span>
-        <p>Instructional frameworks created a reusable template for the content team, reducing the time to structure new content while improving consistency in pedagogical quality across modules.</p>
-      </div>
-    </div>
-
-    <div class="divider" style="margin:40px 0;"></div>
-
-    <!-- CONTRIBUTION 3 -->
-    <div class="contribution-block fade-up">
-      <span class="contribution-num">Contribution 03</span>
-      <h2>Cross-functional Collaboration: Product & Content Teams</h2>
-      <p>Worked across both product and content teams, translating between two teams who often speak different languages: product teams thinking in flows and features, content teams thinking in learning outcomes and curriculum.</p>
-
-      <div class="sub-contribution">
-        <h4>Aligning instructional decisions with product UX</h4>
-        <p>Collaborated with the product team to ensure instructional design decisions were reflected in the platform's UX, advocating for UI changes that supported learning goals (e.g. progressive disclosure of complex content, contextual hints before assessment items) rather than friction-reducing moves that inadvertently undermined retention.</p>
-      </div>
-      <div class="sub-contribution">
-        <h4>Content team guidelines and documentation</h4>
-        <p>Created documentation and guidelines for the content team on structuring learning sequences, making instructional design principles accessible to non-specialists, so they could apply them consistently without needing a designer in every content review cycle.</p>
+      <div class="dec">
+        <div class="dec-vis"><figure class="wg-fig"><img src="assets/wayground/distributive.jpg" alt="Polynomial question with a fill-in-the-blank step and two answer chips" loading="lazy" /></figure></div>
+        <div class="dec-txt"><span class="n">Decision 02</span><h3>One blank, two choices</h3>
+          <dl><div><dt>Choice</dt><dd>Mark the distributive step visually with arrows, then ask for only one missing value with two options.</dd></div>
+          <div><dt>Why</dt><dd>A single decision per step keeps cognitive load low and makes a wrong guess cheap.</dd></div></dl></div>
       </div>
 
-      <div class="impact-callout">
-        <span class="impact-callout-label">What this taught me</span>
-        <p>Instructional design sits at the intersection of UX, content strategy, and learning science. Working in this space showed me how much product design can learn from instructional design, particularly around progressive disclosure, error recovery, and scaffolded complexity, and vice versa.</p>
+      <div class="dec">
+        <div class="dec-vis"><figure class="wg-fig"><img src="assets/wayground/graph-1.jpg" alt="Graph of a thrown stone with a prompt asking what we need to determine" loading="lazy" /></figure></div>
+        <div class="dec-txt"><span class="n">Decision 03</span><h3>Name the goal first</h3>
+          <dl><div><dt>Choice</dt><dd>Start with "We need to determine…" and a graph, before any formula.</dd></div>
+          <div><dt>Why</dt><dd>Knowing what you're looking for turns a wall of symbols into a task.</dd></div></dl></div>
       </div>
-    </div>
 
-    <div class="divider"></div>
+      <div class="dec">
+        <div class="dec-vis"><figure class="wg-fig"><img src="assets/wayground/graph-2.jpg" alt="Second step: vertex formula with values for a and b highlighted" loading="lazy" /></figure></div>
+        <div class="dec-txt"><span class="n">Decision 04</span><h3>Pull the numbers out for them</h3>
+          <dl><div><dt>Choice</dt><dd>Highlight a and b in colour and point to where they sit in the equation.</dd></div>
+          <div><dt>Why</dt><dd>Spotting the right values is a common stumbling block. Colour and arrows remove the hunt.</dd></div></dl></div>
+      </div>
 
-    <!-- LEARNINGS -->
-    <div class="cs-section fade-up">
-      <span class="cs-section-label">Key Learnings</span>
-      <h2>What Wayground taught me</h2>
-      <div class="learnings-grid">
-        <div class="learning-card">
-          <span class="learning-card-icon">🧠</span>
-          <h4>Learning science is UX research</h4>
-          <p>Cognitive load theory, spaced repetition, and retrieval practice are all just UX principles applied to learning contexts. The vocabulary is different; the underlying thinking is the same.</p>
+      <div class="pitched" role="separator"><span>Product ideas that I pitched</span></div>
+
+      <div class="dec">
+        <div class="dec-vis">
+          <div class="grow" role="img" aria-label="Three game styles for grade 5, grade 7 and grade 10, getting progressively more mature and challenging">
+            <div class="g g5"><span class="gl">Grade 5</span><i class="gb a"></i><i class="gb"></i><div class="gs">Play</div></div>
+            <div class="g g7"><span class="gl">Grade 7</span><i class="gb a"></i><i class="gb"></i><div class="gs">Streaks</div></div>
+            <div class="g g10"><span class="gl">Grade 10</span><i class="gb a"></i><i class="gb"></i><div class="gs">Challenge</div></div>
+          </div>
         </div>
-        <div class="learning-card">
-          <span class="learning-card-icon">🔗</span>
-          <h4>Design and content aren't separate</h4>
-          <p>The structure of content IS a design decision. How information is sequenced, chunked, and paced shapes the user experience just as much as the interface does.</p>
-        </div>
-        <div class="learning-card">
-          <span class="learning-card-icon">🌉</span>
-          <h4>Translation is a design skill</h4>
-          <p>Making product team priorities legible to content teams, and vice versa, required the same kind of communication design that makes user research legible to engineers. Translation is underrated.</p>
-        </div>
-        <div class="learning-card">
-          <span class="learning-card-icon">📐</span>
-          <h4>Frameworks scale, one-offs don't</h4>
-          <p>Creating reusable instructional frameworks rather than reviewing content case by case was the highest-leverage contribution I made. Systems thinking applied to content work.</p>
-        </div>
-        <div class="learning-card">
-          <span class="learning-card-icon">🧒</span>
-          <h4>Designing UX for kids is its own discipline</h4>
-          <p>K-12 learners aren't just "adults with less patience"; attention span, reading level, and what actually motivates a 10-year-old versus a working adult are genuinely different research questions, not a simpler version of the same one.</p>
-        </div>
+        <div class="dec-txt"><span class="n">Decision 05</span><h3>Let the game grow up with the student</h3>
+          <dl><div><dt>Observation</dt><dd>The game looked and felt the same from elementary through grade 10.</dd></div>
+          <div><dt>Choice</dt><dd>Evolve the games as students move up, with a more mature feel and slightly harder challenges.</dd></div>
+          <div><dt>Why</dt><dd>Older students outgrow the interface they used two years ago. A step up pulls them back in and makes them want to achieve more.</dd></div></dl></div>
       </div>
-    </div>
+
+      <div class="dec">
+        <div class="dec-vis">
+          <div class="mock">
+            <div class="mk-bg"></div>
+            <div class="mk-card">
+              <div class="mk-head"><span class="mk-logo"><i></i>Revision sheet</span><small>Exam on Friday</small></div>
+              <div class="mk-add"><span>+</span> Add a concept to revise</div>
+              <ul class="mk-list">
+                <li><b>Fractions with unlike denominators</b><div class="bar"><i style="width:35%"></i></div><small>Needs practice</small></li>
+                <li><b>Distributive property</b><div class="bar"><i style="width:62%"></i></div><small>Getting there</small></li>
+                <li class="done"><b>Vertex of a parabola</b><div class="bar"><i style="width:92%"></i></div><small>Strong</small></li>
+              </ul>
+              <div class="mk-cta">Practice 5 questions from my sheet</div>
+            </div>
+          </div>
+          <div class="wg-add" style="margin-top:10px">Concept mock I pitched to the team, not a shipped screen.</div>
+        </div>
+        <div class="dec-txt"><span class="n">Decision 06 · Product concept</span><h3>Let students build their own revision sheet</h3>
+          <dl><div><dt>Observation</dt><dd>Students write down what to brush up on before exams.</dd></div>
+          <div><dt>Idea</dt><dd>A digital, gamified version: students flag concepts, and the platform serves questions from that list.</dd></div>
+          <div><dt>Why</dt><dd>It gives ownership, improves revision and sustains long-term engagement.</dd></div></dl></div>
+      </div>
+
+    </section>
+
+    <!-- CROSS-FUNCTIONAL -->
+    <section class="wg-sec fade-up">
+      <span class="k">06 · Working with the team</span>
+      <h2>Content, engineering and design, aligned.</h2>
+      <p class="lede">The guidance only worked if the math was right, the build was feasible and the experience was consistent. I worked across all three.</p>
+      <div class="team-me"><b>Me</b> as the link between the learning content and the product experience.</div>
+      <div class="team">
+        <div class="wg-card"><div class="ic">∑</div><h4>Subject matter experts</h4><p>Provided the mathematical content. I got my step-by-step content reviewed by them for accuracy.</p><em>Review loop</em></div>
+        <div class="wg-card"><div class="ic">{ }</div><h4>Engineers</h4><p>Worked closely with them to align the UX on what could be built.</p><em>Feasibility</em></div>
+        <div class="wg-card"><div class="ic">◐</div><h4>Product design team</h4><p>Aligned my UX with the product, and pitched my product ideas to them.</p><em>Alignment and pitch</em></div>
+      </div>
+    </section>
+
+    <!-- 06 IMPACT -->
+    <section class="wg-sec fade-up">
+      <span class="k">07 · Outcome</span>
+      <h2>Step-by-step learning changed how students approached problems.</h2>
+      <div class="wg-impact">
+        <div class="wg-card"><h4>More schools trusting the platform</h4><p>Adoption grew across schools.</p></div>
+        <div class="wg-card"><h4>Better exam performance</h4><p>Students did better in their exams.</p></div>
+        <div class="wg-card"><h4>A new approach to questions</h4><p>Students began working through problems step by step.</p></div>
+      </div>
+    </section>
+
+    <!-- 07 LEARNINGS -->
+    <section class="wg-sec fade-up">
+      <span class="k">08 · Takeaways</span>
+      <h2>What I took from it.</h2>
+      <div class="wg-cards">
+        <div class="wg-card"><div class="ic">1</div><h4>Learning science is UX</h4><p>Cognitive load and scaffolding are interaction design problems.</p></div>
+        <div class="wg-card"><div class="ic">2</div><h4>Failure states are design moments</h4><p>The screen after a wrong answer matters most.</p></div>
+        <div class="wg-card"><div class="ic">3</div><h4>Observe first</h4><p>The revision-sheet idea came from watching students, not from a brief.</p></div>
+      </div>
+    </section>
 
     <div class="divider"></div>
     <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:16px;padding-bottom:48px;">
@@ -318,7 +401,7 @@
 
 <footer class="footer">
   <div class="footer-inner">
-    <div class="footer-left">Viha Nagarkatti 🛒</div>
+    <div class="footer-left">Viha Nagarkatti</div>
     <ul class="footer-links">
       <li><a href="https://www.linkedin.com/in/viha-nagarkatti-382a371a8" target="_blank" rel="noopener">LinkedIn</a></li>
       <li><a href="mailto:vihanagarkatti@gmail.com">Email</a></li>
@@ -327,25 +410,10 @@
   </div>
 </footer>
 
-<div class="chat-announce" id="chatAnnounce">
-  <button class="announce-dismiss" id="announceDismiss">✕</button>
-  <span class="announce-headline">🎓 Wayground</span>
-  <p class="announce-body">Questions about this role?</p>
-  <button class="announce-cta" id="announceCta">ask us →</button>
-</div>
-<button class="chat-toggle" id="chatToggle">🛒</button>
-<div class="chat-panel" id="chatPanel">
-  <div class="chat-header">
-    <span class="chat-header-icon">🧾</span>
-    <span>Store Assistant</span>
-    <button class="chat-close" id="chatClose">✕</button>
-  </div>
-  <div class="chat-messages" id="chatMessages"></div>
-  <div class="chat-input-row">
-    <input class="chat-input" id="chatInput" type="text" placeholder="Ask about this role…" autocomplete="off" />
-    <button class="chat-send" id="chatSend">↑</button>
-  </div>
-</div>
+<!-- ══ INFORMATION DESK (chatbot), logic lives in main.js ══ -->
+<div class="chat-announce" id="chatAnnounce"><button class="announce-dismiss" id="announceDismiss" aria-label="Dismiss">✕</button><span class="announce-headline">Need help finding something?</span><p class="announce-body">Ask me about projects, experience, skills or how to reach Viha.</p><button class="announce-cta" id="announceCta">Ask me anything →</button></div>
+<button class="chat-toggle" id="chatToggle" aria-label="Ask me anything about Viha. Open chat"><span class="ct-icon" aria-hidden="true">?</span><span class="ct-label">Ask me anything <small>(about Viha)</small></span></button>
+<div class="chat-panel" id="chatPanel" role="dialog" aria-label="Ask me anything about Viha"><div class="chat-header"><span class="chat-header-icon" aria-hidden="true">?</span><div>Ask me anything <span class="ask-sub">(about Viha)</span><small>Projects, skills, experience, contact</small></div><button class="chat-close" id="chatClose" aria-label="Close chat">✕</button></div><div class="chat-messages" id="chatMessages"></div><div class="chat-input-row"><input class="chat-input" id="chatInput" type="text" placeholder="Ask about projects, tools, availability…" autocomplete="off" aria-label="Type your question" /><button class="chat-send" id="chatSend" aria-label="Send">↑</button></div></div>
 
 <script src="main.js"></script>
 </body>

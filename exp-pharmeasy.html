@@ -3,23 +3,23 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>PharmEasy: Viha Nagarkatti</title>
+  <title>PharmEasy | Viha Nagarkatti</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;600;700&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&family=Roboto:ital,wght@0,400;0,500;0,700;0,900;1,400&family=Space+Grotesk:wght@500;600;700&family=Nunito:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
   <style>
-    :root { --exp-accent: #00A651; --exp-bg: #E8F5F0; }
+    :root { --exp-accent: #00A651; --exp-bg: #cdd7e9; }
     .contribution-block { margin-bottom: 56px; }
     .contribution-num { font-family: var(--font-mono); font-size: 0.72rem; color: var(--exp-accent); letter-spacing: 0.1em; text-transform: uppercase; display: block; margin-bottom: 6px; }
-    .contribution-block > p { color: rgba(26,18,8,0.72); font-size: 0.95rem; line-height: 1.7; margin-bottom: 20px; }
+    .contribution-block > p { color: rgba(12,16,22,0.72); font-size: 0.95rem; line-height: 1.7; margin-bottom: 20px; }
     .sub-contribution { border-left: 2px solid var(--faint); padding-left: 20px; margin: 20px 0; }
     .sub-contribution h4 { font-size: 0.9rem; font-weight: 700; margin-bottom: 6px; }
-    .sub-contribution p { font-size: 0.88rem; color: rgba(26,18,8,0.68); line-height: 1.65; margin: 0; }
+    .sub-contribution p { font-size: 0.88rem; color: rgba(12,16,22,0.68); line-height: 1.65; margin: 0; }
     .sub-contribution + .sub-contribution { margin-top: 18px; }
-    .impact-callout { background: var(--exp-bg); border: 1.5px solid rgba(0,166,81,0.2); border-radius: 6px; padding: 20px 24px; margin: 24px 0; }
+    .impact-callout { background: var(--exp-bg); border: 1.5px solid rgba(34,64,118,0.2); border-radius: 6px; padding: 20px 24px; margin: 24px 0; }
     .impact-callout-label { font-family: var(--font-mono); font-size: 0.68rem; color: var(--exp-accent); text-transform: uppercase; letter-spacing: 0.1em; margin-bottom: 8px; display: block; }
-    .impact-callout p { font-size: 0.88rem; color: rgba(26,18,8,0.72); margin: 0; line-height: 1.6; }
+    .impact-callout p { font-size: 0.88rem; color: rgba(12,16,22,0.72); margin: 0; line-height: 1.6; }
     .learnings-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; margin-top: 24px; }
     .learning-card { padding: 18px 20px; border: 1.5px solid var(--faint); border-radius: 6px; background: var(--paper); }
     .learning-card-icon { font-size: 1.3rem; display: block; margin-bottom: 8px; }
@@ -28,30 +28,85 @@
     /* screen styles */
     .screen-gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 16px; margin: 24px 0; }
     .screen-item img { width: 100%; height: auto; display: block; border-radius: 8px; border: 1px solid var(--faint); transition: transform .2s ease, box-shadow .2s ease; }
-    .screen-item img:hover { transform: translateY(-4px); box-shadow: 0 12px 32px rgba(26,18,8,0.12); }
+    .screen-item img:hover { transform: translateY(-4px); box-shadow: 0 12px 32px rgba(12,16,22,0.12); }
     .screen-caption { font-size: 0.75rem; color: var(--mid); margin-top: 8px; line-height: 1.4; font-style: italic; }
     .img-full { margin: 24px 0; border-radius: 8px; overflow: hidden; border: 1px solid var(--faint); }
     .img-full img { width: 100%; height: auto; display: block; }
     .img-caption { padding: 10px 16px; font-size: 0.78rem; color: var(--mid); font-style: italic; border-top: 1px solid var(--faint); background: var(--shelf-bg); }
-
-    /* these are flat Figma mockups, not edge-to-edge device screenshots,
-       so drop the phone-bezel/notch chrome and just round the image corners */
-    .phone-frame-inner { background: var(--paper); border-radius: 14px; box-shadow: 0 4px 16px rgba(26,18,8,0.08); }
-    .phone-frame-inner::before { display: none; }
-    .phone-frame-inner img { border-radius: 12px; }
+    /* no dark bezel: screens sit on their own light background */
+    .phone-frame-inner{background:#f9f9ff;border:1px solid rgba(12,16,22,.12);box-shadow:0 6px 20px rgba(12,16,22,.1)}
+    .phone-frame-inner::before{display:none}
+    .phone-frame-inner img{border-radius:0}
+    /* ── Round 14: research-led layout ── */
+    .pe-sec{margin:0 0 88px}
+    .pe-k{font-family:var(--font-mono);font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;color:var(--exp-accent);display:block;margin-bottom:8px}
+    .pe-sec h2{font-size:clamp(1.5rem,3.2vw,2.2rem);line-height:1.15;margin:0 0 12px;max-width:24ch}
+    .pe-lede{font-size:1rem;line-height:1.65;color:rgba(12,16,22,.72);max-width:62ch;margin:0 0 26px}
+    .pe-step{display:flex;align-items:center;gap:10px;font-family:var(--font-mono);font-size:.68rem;letter-spacing:.1em;text-transform:uppercase;color:rgba(12,16,22,.5);margin:30px 0 12px}
+    .pe-step b{display:inline-grid;place-items:center;min-width:24px;height:24px;border-radius:99px;background:var(--exp-accent);color:#fff;font-weight:500}
+    .pe-card{background:#fff;border:1.5px solid rgba(12,16,22,.1);border-radius:14px;padding:20px}
+    .pe-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px}
+    .pe-card h4{font-size:.95rem;margin:0 0 6px}.pe-card p{font-size:.84rem;line-height:1.55;color:rgba(12,16,22,.66);margin:0}
+    .pe-ic{display:grid;place-items:center;width:38px;height:38px;border-radius:10px;background:var(--exp-bg);color:var(--exp-accent);font-weight:700;margin-bottom:12px;font-family:var(--font-mono);font-size:.82rem}
+    .pe-add{border:1.5px dashed rgba(12,16,22,.25);border-radius:12px;padding:14px 18px;font-size:.82rem;color:rgba(12,16,22,.5);margin-top:14px;line-height:1.5}
+    /* who-uses-it diagram */
+    .mism{display:grid;grid-template-columns:1fr auto 1fr;gap:16px;align-items:stretch;background:#fff;border:1.5px solid rgba(12,16,22,.1);border-radius:16px;padding:22px}
+    .mism .col{display:flex;flex-direction:column;gap:10px}
+    .mism small{font-family:var(--font-mono);font-size:.64rem;letter-spacing:.1em;text-transform:uppercase;color:rgba(12,16,22,.45)}
+    .mism .big{font-size:1.5rem;font-weight:700;line-height:1.1}
+    .mism .dots{display:flex;flex-wrap:wrap;gap:6px}.mism .dots i{width:16px;height:16px;border-radius:50%;background:var(--exp-accent)}.mism .dots i.o{background:#e8772e}
+    .mism .gap{align-self:center;font-size:1.6rem;color:var(--exp-accent)}
+    .mism p{margin:0;font-size:.86rem;line-height:1.5;color:rgba(12,16,22,.68)}
+    /* research -> design pairs */
+    .pair{display:grid;grid-template-columns:1fr 36px 1fr;gap:0;align-items:stretch;margin-bottom:12px}
+    .pair .r,.pair .d{border-radius:14px;padding:16px 18px;font-size:.88rem;line-height:1.5}
+    .pair .r{background:#fff;border:1.5px solid rgba(12,16,22,.1)}
+    .pair .d{background:var(--exp-bg);border:1.5px solid rgba(34,64,118,.25)}
+    .pair small{display:block;font-family:var(--font-mono);font-size:.62rem;letter-spacing:.1em;text-transform:uppercase;color:rgba(12,16,22,.45);margin-bottom:4px}
+    .pair .ar{display:grid;place-items:center;color:var(--exp-accent);font-weight:700}
+    .pe-chat{background:#d3dae7;border-radius:16px;padding:16px;display:grid;gap:8px;max-width:420px}
+    .pe-chat div{max-width:82%;padding:9px 12px;border-radius:12px;font-size:.84rem;line-height:1.4;background:#fff}
+    .pe-chat .me{margin-left:auto;background:#b2c5e9}
+    .pe-chat .conf{display:flex;gap:8px;background:none;padding:0;max-width:100%}.pe-chat .conf span{flex:1;text-align:center;background:#fff;border-radius:999px;padding:8px;font-size:.8rem;color:#192e56;font-weight:600}
+    .pe-chat .call{background:var(--exp-accent);color:#fff;text-align:center;max-width:100%;border-radius:999px;font-weight:600}
+    .pe-two{display:grid;grid-template-columns:1fr 1.2fr;gap:28px;align-items:center}
+    @media(max-width:820px){.mism{grid-template-columns:1fr}.mism .gap{transform:rotate(90deg)}.pair{grid-template-columns:1fr}.pair .ar{padding:6px;transform:rotate(90deg)}.pe-two{grid-template-columns:1fr}}
+    .pe-fig{margin:0;border-radius:14px;overflow:hidden;background:#fff;border:1px solid rgba(12,16,22,.12)}
+    .pe-fig.dark{background:#3d424b}.pe-fig img{display:block;width:100%;height:auto}.pe-fig a{display:block}
+    .pe-fig figcaption{background:#fff;padding:12px 16px;font-size:.82rem;line-height:1.5;color:rgba(12,16,22,.68);border-top:1px solid rgba(12,16,22,.08)}
+    .pair .d em{display:block;font-style:normal;font-size:.78rem;color:rgba(12,16,22,.55);margin-top:4px}
+    .pe-sub{font-size:.88rem;line-height:1.55;color:rgba(12,16,22,.66);margin:6px 0 0;padding:12px 16px;border-left:3px solid var(--exp-accent)}
+    .pe-study{display:grid;grid-template-columns:150px 1fr;gap:24px;background:#fff;border:1.5px solid rgba(12,16,22,.1);border-radius:16px;padding:24px;margin-bottom:16px}
+    .pe-big b{display:block;font-size:2.6rem;line-height:1;color:var(--exp-accent)}.pe-big span{font-size:.8rem;color:rgba(12,16,22,.6)}
+    .pe-study h3{font-size:1.2rem;line-height:1.25;margin:0 0 8px}
+    .pe-q{font-size:.9rem;line-height:1.55;color:rgba(12,16,22,.7);margin:0 0 14px}
+    .pe-find{background:var(--exp-bg);border:1.5px solid rgba(34,64,118,.25);border-radius:12px;padding:12px 16px;font-weight:600;margin-bottom:14px}
+    .pe-find small,.pe-lab{display:block;font-family:var(--font-mono);font-size:.62rem;letter-spacing:.1em;text-transform:uppercase;color:rgba(12,16,22,.45);font-weight:400;margin-bottom:4px}
+    .pe-chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}.pe-chips span{padding:8px 14px;border-radius:999px;background:#fff;border:1.5px solid rgba(34,64,118,.35);font-size:.86rem}
+    @media(max-width:820px){.pe-study{grid-template-columns:1fr;gap:12px}}
+    .gen-grid{display:grid;grid-template-columns:minmax(220px,340px) 1fr;gap:24px;align-items:start;margin-bottom:8px}
+    .flow-steps{list-style:none;counter-reset:fs;margin:0 0 16px;padding:0;display:grid;gap:8px}
+    .flow-steps li{counter-increment:fs;display:grid;grid-template-columns:30px 1fr;column-gap:12px;align-items:center;background:#fff;border:1.5px solid rgba(12,16,22,.1);border-radius:12px;padding:10px 14px}
+    .flow-steps li::before{content:counter(fs);grid-row:span 2;display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--exp-accent);color:#fff;font-family:var(--font-mono);font-size:.78rem}
+    .flow-steps b{font-size:.92rem}.flow-steps span{font-size:.8rem;color:rgba(12,16,22,.6)}
+    .dec-list{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+    .dec-list div{background:var(--exp-bg);border:1.5px solid rgba(34,64,118,.22);border-radius:12px;padding:12px 14px}
+    .dec-list small{display:block;font-family:var(--font-mono);font-size:.6rem;letter-spacing:.1em;text-transform:uppercase;color:rgba(12,16,22,.45)}
+    .dec-list b{display:block;font-size:.88rem;margin:2px 0 4px}.dec-list p{margin:0;font-size:.8rem;line-height:1.45;color:rgba(12,16,22,.66)}
+    @media(max-width:820px){.gen-grid{grid-template-columns:1fr}.gen-left{max-width:340px}.dec-list{grid-template-columns:1fr}}
   </style>
 </head>
 <body>
 
 <nav class="nav">
   <div class="nav-inner">
-    <a href="index.html" class="nav-logo"><span class="nav-logo-dot"></span>Viha's Store</a>
+    <a href="index.html" class="nav-logo"><span class="nav-logo-dot"></span>Viha's Portfolio</a>
     <ul class="nav-links">
-      <li><a href="index.html">Home</a></li>
+      <li><a href="index.html?home=1">Home</a></li>
       <li><a href="projects.html">Projects</a></li>
       <li><a href="work.html" class="active">Experience</a></li>
       <li><a href="about.html">About</a></li>
-      <li><a href="mailto:vihanagarkatti@gmail.com" class="nav-cta">Say hello 👋</a></li>
+      <li><a href="mailto:vihanagarkatti@gmail.com" class="nav-cta">Contact</a></li>
     </ul>
   </div>
 </nav>
@@ -64,171 +119,205 @@
 
   <header class="cs-hero fade-up">
     <div class="cs-meta">
-      <span class="tag tag-soft" style="background:#E8F5F0;color:#00A651;border-color:#00A651;">Product Design Intern</span>
+      <span class="tag tag-soft" style="background:#cdd7e9;color:#00A651;border-color:#00A651;">Product Design Intern</span>
       <span class="tag tag-outline">Health Tech</span>
-      <span class="tag tag-soft">Mobile + Web</span>
-      <span class="tag tag-soft">Current</span>
+      <span class="tag tag-soft">Research-led</span>
+      <span class="tag tag-soft">Conversational UX</span>
     </div>
     <h1 class="cs-title">PharmEasy</h1>
-    <p class="cs-subtitle">India's leading online pharmacy and health platform. As a Product Design Intern, I worked across four distinct workstreams: user research for a 50+ conversational commerce feature, UX analysis of 10+ journeys, UI design across Android and web, and strategic internal documentation.</p>
-
+    <p class="cs-subtitle">India's leading online pharmacy and health platform. I started every piece of work with research: who is really using the app, what they already know how to use, and what competitors do better.</p>
+    <div class="label-strip" style="--ls:#00A651"><div><small>Role</small><b>Product Design Intern</b></div><div><small>Focus</small><b>Research-led product design for a pharmacy app</b></div><div><small>Approach</small><b>Interviews, journey maps, competitor analysis</b></div><div><small>When</small><b>Jan – Jun 2025</b></div><div class="ls-bc" aria-hidden="true"><div class="ls-bars"></div><div class="ls-code">PE · 2025</div></div></div>
     <div class="cs-stats">
-      <div class="cs-stat"><span class="cs-stat-num" style="color:#00A651;">4</span><span class="cs-stat-label">workstreams: research, UX analysis, UI design, strategy</span></div>
-      <div class="cs-stat"><span class="cs-stat-num" style="color:#00A651;">50+</span><span class="cs-stat-label">age group, primary user segment for conversational commerce research</span></div>
-      <div class="cs-stat"><span class="cs-stat-num" style="color:#00A651;">10+</span><span class="cs-stat-label">user journeys mapped end-to-end across health features</span></div>
-      <div class="cs-stat"><span class="cs-stat-num" style="color:#00A651;">Jan '25</span><span class="cs-stat-label">start date · ongoing · cross-functional team</span></div>
-    </div>
-
-    <div class="phone-gallery">
-      <div class="phone-frame">
-        <div class="phone-frame-inner"><img src="assets/pharmeasy/pharmeasy-1.png" alt="PharmEasy onboarding" /></div>
-        <p class="phone-frame-caption">Assistant onboarding</p>
-      </div>
-      <div class="phone-frame">
-        <div class="phone-frame-inner"><img src="assets/pharmeasy/pharmeasy-7.png" alt="PharmEasy assistant home" /></div>
-        <p class="phone-frame-caption">Conversational home</p>
-      </div>
-      <div class="phone-frame">
-        <div class="phone-frame-inner"><img src="assets/pharmeasy/pharmeasy-2.png" alt="PharmEasy family profile" /></div>
-        <p class="phone-frame-caption">Family health profile</p>
-      </div>
-      <div class="phone-frame">
-        <div class="phone-frame-inner"><img src="assets/pharmeasy/pharmeasy-9.png" alt="PharmEasy reorder" /></div>
-        <p class="phone-frame-caption">One-tap reorder</p>
-      </div>
+      <div class="cs-stat"><span class="cs-stat-num" style="color:#00A651;">5</span><span class="cs-stat-label">contributions, each started with research</span></div>
+      <div class="cs-stat"><span class="cs-stat-num" style="color:#00A651;">300+</span><span class="cs-stat-label">users interviewed across two research studies</span></div>
+      <div class="cs-stat"><span class="cs-stat-num" style="color:#00A651;">10–15+</span><span class="cs-stat-label">platforms whose user journeys I mapped</span></div>
     </div>
   </header>
 
   <div class="cs-body">
 
-    <div class="contribution-block fade-up">
-      <span class="contribution-num">Contribution 01</span>
-      <h2>Conversational Commerce Research: 50+ Users</h2>
-      <p>Led the research workstream for a conversational commerce feature targeting users aged 50+. This demographic represents a growing share of PharmEasy's user base, yet existing conversational UI patterns consistently fail them.</p>
+    <!-- C1 -->
+    <section class="pe-sec fade-up">
+      <span class="pe-k">Contribution 01 · Primary</span>
+      <h2>A conversational assistant for people who didn't grow up with apps</h2>
+      <p class="pe-lede">I was handed a problem statement and built the answer from research, step by step.</p>
 
+      <div class="pe-step"><b>1</b>The problem statement</div>
+      <div class="mism" role="img" aria-label="Most end users are over 50, but the app is often used by family members and caregivers under 50">
+        <div class="col"><small>Who the care is for</small><div class="big">Most end users are 50+</div><div class="dots"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><p>The people the medicines are for.</p></div>
+        <div class="gap">≠</div>
+        <div class="col"><small>Who often uses the app</small><div class="big">Family and caregivers, under 50</div><div class="dots"><i class="o"></i><i class="o"></i><i class="o"></i><i class="o"></i><i class="o"></i><i class="o"></i><i class="o"></i><i class="o"></i></div><p>Observed from the data: they order on behalf of a parent or relative.</p></div>
+      </div>
+      <p class="pe-lede" style="margin-top:18px">So the 50+ users who need the help most are often the ones least served. The team's hypothesis: a conversational bot could help them directly.</p>
+
+      <div class="pe-step"><b>2</b>So what my research showed</div>
+      <div class="pe-card" style="max-width:640px"><div class="pe-ic">WA</div><h4>People over 50 are most comfortable with WhatsApp-style interfaces</h4><p>Not with new app patterns. They already have a mental model for chat, and for other familiar interfaces such as Telegram, bank bots, IRCTC, Alexa and Siri. I built the experience around it.</p></div>
+
+      <div class="pe-step"><b>3</b>Research → design</div>
+      <div class="pair"><div class="r"><small>User thinking</small>“Will I make a mistake?”</div><div class="ar">→</div><div class="d"><small>Design</small>“Payment will only go through after you click CONFIRM”<em>Eases the “what ifs”</em></div></div>
+      <div class="pair"><div class="r"><small>User thinking</small>“How do I know where to find…?”</div><div class="ar">→</div><div class="d"><small>Design</small>A floating button that guides users through the app<em>Helps users who get lost</em></div></div>
+      <div class="pair"><div class="r"><small>User thinking</small>“I often forget my tasks”</div><div class="ar">→</div><div class="d"><small>Design</small>Reminders for medicines, physio and supplements<em>Fits into a daily routine</em></div></div>
+      <div class="pair"><div class="r"><small>User thinking</small>Voice assistants keep listening without a command</div><div class="ar">→</div><div class="d"><small>Design</small>Press again to speak, plus continuous conversation and a reminder to command again<em>Learned from Alexa, Google and Siri</em></div></div>
+      <div class="pair"><div class="r"><small>User thinking</small>When clueless, people restart things</div><div class="ar">→</div><div class="d"><small>Design</small>A “Start over” option<em>Mirrors how they restart phones, TVs and browsers</em></div></div>
+      <div class="pair"><div class="r"><small>User thinking</small>“How do I know this is safe and accurate?”</div><div class="ar">→</div><div class="d"><small>Design</small>Reassuring phrases like “this is recommended by…”<em>Answers doubt about information found online</em></div></div>
+      <div class="pair"><div class="r"><small>User thinking</small>Some people prefer a call, but curiosity helps</div><div class="ar">→</div><div class="d"><small>Design</small>“Would you want to chat before calling?”<em>Informs and makes them curious; could start with a conversational bot</em></div></div>
+      <div class="pair"><div class="r"><small>User thinking</small>Easier to trust help made for them</div><div class="ar">→</div><div class="d"><small>Design</small>“Made for you, easy, fast…”<em>More open to trying when external help is offered</em></div></div>
+      <div class="pair"><div class="r"><small>User thinking</small>Hard to recall medicines and searches</div><div class="ar">→</div><div class="d"><small>Design</small>Easy history access and prompting words<em>Helps recall medications, words and searches</em></div></div>
+      <div class="pair"><div class="r"><small>User thinking</small>Too many nudges feel intimidating</div><div class="ar">→</div><div class="d"><small>Design</small>“Add to favourites”, “Add to homepage”<em>Makes users feel in control</em></div></div>
+      <div class="pe-sub">Plus: multilingual support, adjustable speaking speed, large type with high contrast on a light background, no jargon, and as many icons as possible.</div>
+      <figure class="pe-fig dark pe-small" style="margin-top:16px;max-width:560px"><a href="assets/pharmeasy/board-right.jpg" target="_blank" rel="noopener"><img src="assets/pharmeasy/board-right.jpg" alt="Research board with the reasoning behind each design response" loading="lazy" /></a><figcaption><b>The reasoning behind each response.</b> Yellow notes capture what users said or did. Tap to enlarge.</figcaption></figure>
+
+      <div class="pe-step"><b>4</b>The flow and wireframes</div>
+      <figure class="pe-fig"><a href="assets/pharmeasy/flow.jpg" target="_blank" rel="noopener"><img src="assets/pharmeasy/flow.jpg" alt="User flow from homepage through text, voice or call, chat, cart and payment" loading="lazy" /></a><figcaption><b>User flow.</b> Text, voice or call from the homepage, then chat, product details, cart, billing and a thank-you page, with a call to an executive available throughout. Tap to enlarge.</figcaption></figure>
+      <figure class="pe-fig dark" style="margin-top:16px"><a href="assets/pharmeasy/wireframes.jpg" target="_blank" rel="noopener"><img src="assets/pharmeasy/wireframes.jpg" alt="Low-fidelity wireframes of the assistant flow" loading="lazy" /></a><figcaption><b>Wireframes.</b> Tap to enlarge.</figcaption></figure>
+
+      <div class="pe-step"><b>5</b>The final design</div>
       <div class="phone-gallery">
-        <div class="phone-frame">
-          <div class="phone-frame-inner"><img src="assets/pharmeasy/pharmeasy-2.png" alt="Family health profile" /></div>
-          <p class="phone-frame-caption">Caregiver profile: daughter managing father's health</p>
-        </div>
-        <div class="phone-frame">
-          <div class="phone-frame-inner"><img src="assets/pharmeasy/pharmeasy-3.png" alt="Conversational health assistant" /></div>
-          <p class="phone-frame-caption">50+ conversational flow: voice + simplified UI</p>
-        </div>
+        <div class="phone-frame"><div class="phone-frame-inner"><img src="assets/pharmeasy/pharmeasy-1.png" alt="Assistant onboarding" /></div><p class="phone-frame-caption">Assistant onboarding</p></div>
+        <div class="phone-frame"><div class="phone-frame-inner"><img src="assets/pharmeasy/pharmeasy-7.png" alt="Assistant home" /></div><p class="phone-frame-caption">Assistant home</p></div>
+        <div class="phone-frame"><div class="phone-frame-inner"><img src="assets/pharmeasy/pharmeasy-3.png" alt="Conversational flow" /></div><p class="phone-frame-caption">Conversational flow</p></div>
       </div>
+    </section>
 
-      <div class="sub-contribution">
-        <h4>User research: interviews with 50+ demographic</h4>
-        <p>Conducted in-depth interviews to surface healthcare concerns, digital friction points, and shopping preferences. Studied apps they already used comfortably (WhatsApp, YouTube) to understand existing muscle memory before designing new patterns.</p>
+    <!-- C2 -->
+    <section class="pe-sec fade-up">
+      <span class="pe-k">Contribution 02</span>
+      <h2>I studied 10–15+ platforms to see what users need</h2>
+      <p class="pe-lede">Before proposing anything, I mapped journeys across competitors and annotated every screen. Each lens answered a different question.</p>
+
+      <div class="pe-step"><b>1</b>How do lab-test apps build trust?</div>
+      <p class="pe-q">Tata 1mg, Apollo, Healthians and Orange Health, screen by screen.</p>
+      <div class="pe-chips"><span>Live and real pictures</span><span>Real, relatable people and scenarios</span><span>“Trusted by customers”</span><span>A doctor present</span><span>Experts and guidance named</span><span>Number of users who took each test</span><span>Credentials and authentication</span><span>“Well trained” staff</span><span>Fast delivery as the headline</span></div>
+      <figure class="pe-fig dark" style="margin-top:12px"><a href="assets/pharmeasy/ca-labs.jpg" target="_blank" rel="noopener"><img src="assets/pharmeasy/ca-labs.jpg" alt="Annotated screens from Tata 1mg, Apollo, Healthians and Orange Health" loading="lazy" /></a><figcaption><b>Lab-test journeys, annotated.</b> Green dots mark each trust cue. Tap to enlarge.</figcaption></figure>
+
+      <div class="pe-step"><b>2</b>How do others promise delivery time, and what happens when they're late?</div>
+      <p class="pe-q">Zomato, BigBasket, Zepto and Domino's.</p>
+      <div class="pe-grid">
+        <div class="pe-card"><h4>Zomato · On-Time or Free</h4><p>A free label, but capped (up to ₹200–250). Shown in the app as posts, videos and billboards.</p></div>
+        <div class="pe-card"><h4>BigBasket · 10% cashback</h4><p>Cashback if delivered late. Shown in the app and in ads.</p></div>
+        <div class="pe-card"><h4>Zepto · 10 minutes or less</h4><p>Every screen, ad, post, billboard and video states the time, in bold.</p></div>
+        <div class="pe-card"><h4>Domino's · 30 minutes or free</h4><p>Lives in ads only, not in the app, and is widely known.</p></div>
       </div>
-      <div class="sub-contribution">
-        <h4>Caregiver use case discovery</h4>
-        <p>Identified a secondary user type no competitor had centred: the caregiver managing an elderly family member's health through the same app. Mapped 6 distinct caregiver scenarios and presented them as new product roadmap opportunities.</p>
+      <figure class="pe-fig dark" style="margin-top:12px"><a href="assets/pharmeasy/ca-zomato.jpg" target="_blank" rel="noopener"><img src="assets/pharmeasy/ca-zomato.jpg" alt="Zomato on-time or free promise and where it appears in the flow" loading="lazy" /></a><figcaption><b>Zomato.</b> The delivery time shown in the cart differs from earlier screens. Tap to enlarge.</figcaption></figure>
+      <figure class="pe-fig dark" style="margin-top:12px"><a href="assets/pharmeasy/ca-bigbasket.jpg" target="_blank" rel="noopener"><img src="assets/pharmeasy/ca-bigbasket.jpg" alt="BigBasket guarantees and where they appear in the flow" loading="lazy" /></a><figcaption><b>BigBasket.</b> Same inconsistency: the time in the cart differs from earlier screens.</figcaption></figure>
+      <figure class="pe-fig dark" style="margin-top:12px"><a href="assets/pharmeasy/ca-zepto.jpg" target="_blank" rel="noopener"><img src="assets/pharmeasy/ca-zepto.jpg" alt="Zepto and Domino's delivery-time messaging" loading="lazy" /></a><figcaption><b>Zepto and Domino's.</b> One consistent promise, repeated everywhere.</figcaption></figure>
+
+      <div class="pe-step"><b>3</b>What nudges do other apps use?</div>
+      <p class="pe-q">Search, product page and cart flows, annotated for each nudge.</p>
+      <div class="pe-chips"><span>Same image size for all products, so users must read</span><span>“Delivery free” mentioned in search</span><span>A cheaper alternative nudge</span><span>Back-of-pack content on the product page</span><span>Dosage type and “view similar”</span><span>A pop-up each time something is added to cart</span><span>Bill summary only after tapping “to pay”</span></div>
+      <figure class="pe-fig dark" style="margin-top:12px"><a href="assets/pharmeasy/ca-n1.jpg" target="_blank" rel="noopener"><img src="assets/pharmeasy/ca-n1.jpg" alt="Search results, product page and cheaper-nudge screens" loading="lazy" /></a><figcaption><b>Search to product page.</b> Tap to enlarge.</figcaption></figure>
+      <figure class="pe-fig dark" style="margin-top:12px"><a href="assets/pharmeasy/ca-n2.jpg" target="_blank" rel="noopener"><img src="assets/pharmeasy/ca-n2.jpg" alt="Search and product page nudges" loading="lazy" /></a><figcaption><b>Product page nudges.</b></figcaption></figure>
+      <figure class="pe-fig dark" style="margin-top:12px"><a href="assets/pharmeasy/ca-n3.jpg" target="_blank" rel="noopener"><img src="assets/pharmeasy/ca-n3.jpg" alt="Cart screens with prescription and bill summary nudges" loading="lazy" /></a><figcaption><b>Cart.</b> Prescription handling and the bill summary.</figcaption></figure>
+
+      <div class="pe-step"><b>4</b>How do apps onboard and log in new users?</div>
+      <p class="pe-q">Retro, Swiggy, Tata 1mg, Flo, Uber, Telegram and Third Wave Coffee, screen by screen, from first launch to sign-in.</p>
+      <figure class="pe-fig dark" style="margin-top:12px;max-width:520px"><a href="assets/pharmeasy/ob-all.jpg" target="_blank" rel="noopener"><img src="assets/pharmeasy/ob-all.jpg" alt="Onboarding and login screens for seven apps" loading="lazy" /></a><figcaption><b>Seven onboarding flows.</b> Tap to enlarge.</figcaption></figure>
+      <div class="pe-grid" style="margin-top:16px">
+        <div class="pe-card"><div class="pe-ic">☺</div><h4>Social and fun apps</h4><p>Onboarding is more playful.</p></div>
+        <div class="pe-card"><div class="pe-ic">♡</div><h4>Serious apps</h4><p>Onboarding is more personalised. Flo asks a series of questions to tailor itself to you.</p></div>
+        <div class="pe-card"><div class="pe-ic">4–5</div><h4>E-commerce and utility</h4><p>Uber, Telegram and Tata 1mg keep it to a basic four-to-five-screen onboarding.</p></div>
       </div>
+    </section>
 
-      <div class="impact-callout">
-        <span class="impact-callout-label">Impact</span>
-        <p>The caregiver use case expanded the definition of the target user for the conversational commerce feature: a net-new product direction surfaced through research, not assumption.</p>
-      </div>
-    </div>
+    <!-- C3 -->
+    <section class="pe-sec fade-up">
+      <span class="pe-k">Contribution 03</span>
+      <h2>Researching where PharmEasy could expand, and why users drop off</h2>
+      <p class="pe-lede">Before the team built anything, I ran the research: new health verticals to expand into, and the reasons people abandon their cart.</p>
 
-    <div class="divider" style="margin:40px 0;"></div>
-
-    <div class="contribution-block fade-up">
-      <span class="contribution-num">Contribution 02</span>
-      <h2>UX Analysis: Journey Mapping at Scale</h2>
-      <p>Conducted systematic competitor analysis and mapped 10+ user journeys across PharmEasy's health features, translating findings directly into sprint planning inputs.</p>
-
-      <div class="phone-gallery">
-        <div class="phone-frame">
-          <div class="phone-frame-inner"><img src="assets/pharmeasy/pharmeasy-4.png" alt="Order verification journey" /></div>
-          <p class="phone-frame-caption">Order verification: pharmacist review flow</p>
-        </div>
-        <div class="phone-frame">
-          <div class="phone-frame-inner"><img src="assets/pharmeasy/pharmeasy-5.png" alt="Conversational recommendation" /></div>
-          <p class="phone-frame-caption">50+ product recommendation: Accu-Chek for seniors</p>
-        </div>
-      </div>
-
-      <div class="impact-callout">
-        <span class="impact-callout-label">Impact</span>
-        <p>Journey maps for 10+ flows gave the product team a shared language for discussing user pain points. Competitive analysis of delivery guarantee UX directly shaped the "On Time or Free" feature update.</p>
-      </div>
-    </div>
-
-    <div class="divider" style="margin:40px 0;"></div>
-
-    <div class="contribution-block fade-up">
-      <span class="contribution-num">Contribution 03</span>
-      <h2>UI Design: Android, Web & Design System</h2>
-      <p>Designed across both mobile and web platforms, working within PharmEasy's existing design language while contributing new components that extended the system.</p>
-
-      <div class="phone-gallery">
-        <div class="phone-frame">
-          <div class="phone-frame-inner"><img src="assets/pharmeasy/pharmeasy-6.png" alt="Sore throat symptom checker" /></div>
-          <p class="phone-frame-caption">Symptom checker: sore throat flow</p>
-        </div>
-        <div class="phone-frame">
-          <div class="phone-frame-inner"><img src="assets/pharmeasy/pharmeasy-8.png" alt="Prescription upload" /></div>
-          <p class="phone-frame-caption">Prescription scan + auto-extract</p>
-        </div>
-        <div class="phone-frame">
-          <div class="phone-frame-inner"><img src="assets/pharmeasy/pharmeasy-9.png" alt="Reorder Metformin" /></div>
-          <p class="phone-frame-caption">One-tap reorder: Metformin 500mg</p>
+      <div class="pe-study">
+        <div class="pe-big"><b>4</b><span>verticals explored</span></div>
+        <div>
+          <h3>Which new verticals could PharmEasy expand into?</h3>
+          <p class="pe-q">Menstrual health, physiotherapy, ambulance services and weight management. For each, I combined competitor analysis with user interviews.</p>
+          <div class="pe-grid">
+            <div class="pe-card"><div class="pe-ic">01</div><h4>Menstrual health</h4><p>Demand and current habits, researched through 150+ interviews (above).</p></div>
+            <div class="pe-card"><div class="pe-ic">02</div><h4>Physiotherapy</h4><p>Competitor analysis and user interviews.</p></div>
+            <div class="pe-card"><div class="pe-ic">03</div><h4>Ambulance services</h4><p>Competitor analysis and user interviews.</p></div>
+            <div class="pe-card"><div class="pe-ic">04</div><h4>Weight management</h4><p>Competitor analysis and user interviews.</p></div>
+          </div>
         </div>
       </div>
 
-      <div class="impact-callout">
-        <span class="impact-callout-label">Impact</span>
-        <p>Design system contributions reduced duplication across 3 parallel product teams. Icon redesigns improved visual clarity confirmed in internal stakeholder reviews.</p>
-      </div>
-    </div>
-
-    <div class="divider" style="margin:40px 0;"></div>
-
-    <div class="contribution-block fade-up">
-      <span class="contribution-num">Contribution 04</span>
-      <h2>Strategy: SOPs & Internal Rollout</h2>
-      <p>In the final phase, I contributed to a less typical but equally valuable area: strategic documentation and internal feature rollout planning.</p>
-
-      <div class="phone-gallery">
-        <div class="phone-frame">
-          <div class="phone-frame-inner"><img src="assets/pharmeasy/pharmeasy-7.png" alt="PharmEasy assistant home" /></div>
-          <p class="phone-frame-caption">Assistant home: 4 quick actions</p>
-        </div>
-        <div class="phone-frame">
-          <div class="phone-frame-inner"><img src="assets/pharmeasy/pharmeasy-3.png" alt="Conversational flow" /></div>
-          <p class="phone-frame-caption">Voice + text, designed for 50+</p>
+      <div class="pe-study">
+        <div class="pe-big"><b>150+</b><span>users interviewed</span></div>
+        <div>
+          <h3>Would people use a menstrual health vertical on PharmEasy?</h3>
+          <p class="pe-q">Initial-stage research to size demand in the Indian market, and to learn how people look after their menstrual health today.</p>
+          <div class="pe-find"><small>Finding</small>Most people shy away from even talking about the subject.</div>
+          <small class="pe-lab">How people track and look after it today</small>
+          <div class="pe-chips"><span>A third-party app (Flo)</span><span>A physical calendar</span><span>Their phone calendar</span><span>They just wing it</span></div>
         </div>
       </div>
 
-      <div class="sub-contribution">
-        <h4>No-cost marketing strategy</h4>
-        <p>Developed organic, zero-budget marketing ideas for feature promotion across social channels, using educational content formats aligned with PharmEasy's health-platform context and trust-sensitive brand.</p>
-      </div>
-      <div class="sub-contribution">
-        <h4>Standard Operating Procedures</h4>
-        <p>Authored SOPs for spreading feature awareness internally: digital channels (emailers, Slack) and offline (printed posters, team briefings), ensuring frontline staff could articulate new features confidently from launch day.</p>
+      <div class="pe-study">
+        <div class="pe-big"><b>150+</b><span>users called</span></div>
+        <div>
+          <h3>Why do people drop off after adding something to the cart?</h3>
+          <p class="pe-q">I called users to ask whether it was a personal choice, or something about the app or website that stopped them.</p>
+          <small class="pe-lab">What I heard</small>
+          <div class="pe-grid" style="margin-top:8px">
+            <div class="pe-card"><div class="pe-ic">✕</div><h4>They no longer wanted it</h4><p>A personal choice, not a product problem.</p></div>
+            <div class="pe-card"><div class="pe-ic">₹</div><h4>Just checking the final price</h4><p>The cart was used as a price check.</p></div>
+            <div class="pe-card"><div class="pe-ic">⏱</div><h4>Delivery date too late</h4><p>The promised date put them off.</p></div>
+            <div class="pe-card"><div class="pe-ic">Rx</div><h4>Prescription step felt tedious</h4><p>Some medicines need an uploaded prescription before they can be bought online.</p></div>
+          </div>
+        </div>
       </div>
 
-      <div class="impact-callout">
-        <span class="impact-callout-label">What this taught me</span>
-        <p>A feature that launches without an internal communication plan is half-launched. SOPs gave me a product management perspective: design decisions have to survive the handoff to sales, support, and ops, not just engineering.</p>
+      <div class="pe-step"><b>→</b>What happened next</div>
+      <div class="pe-grid">
+        <div class="pe-card"><div class="pe-ic">🚑</div><h4>Ambulance services</h4><p>PharmEasy implemented them, in one city.</p></div>
+        <div class="pe-card"><div class="pe-ic">✕</div><h4>Menstrual tracking</h4><p>Not taken forward.</p></div>
+        <div class="pe-card"><div class="pe-ic">🛒</div><h4>Cart drop-off</h4><p>Addressed through nudges, which I researched next: no delivery cost, discounts, cashbacks and offers.</p></div>
       </div>
-    </div>
+    </section>
 
-    <div class="divider"></div>
+    <!-- C4 (design system) -->
+    <section class="pe-sec fade-up">
+      <span class="pe-k">Contribution 04</span>
+      <h2>Redesigning cards and landing pages</h2>
+      <p class="pe-lede">Alongside the design system, where I improved the navigation bar icons and other visual elements, I redesigned individual cards and whole landing pages.</p>
 
-    <div class="cs-section fade-up">
-      <span class="cs-section-label">Key Learnings</span>
-      <h2>What PharmEasy taught me</h2>
-      <div class="learnings-grid">
-        <div class="learning-card"><span class="learning-card-icon">👴</span><h4>Design for the edges, not the average</h4><p>Designing for 50+ users forced me to question every assumption about "normal" digital behaviour. The constraints made the work better across the board.</p></div>
-        <div class="learning-card"><span class="learning-card-icon">🔄</span><h4>Systems thinking at scale</h4><p>At PharmEasy's scale, inconsistency compounds. One misaligned component creates ripples across 3 product teams. Design the system first, the screen second.</p></div>
-        <div class="learning-card"><span class="learning-card-icon">🤝</span><h4>Cross-functional fluency</h4><p>Presenting to PMs, engineers, and stakeholders in the same week taught me to frame design decisions in terms of user value and business outcomes, not aesthetics.</p></div>
-        <div class="learning-card"><span class="learning-card-icon">📝</span><h4>Documentation is design</h4><p>Writing SOPs and journey maps is design work. Clarity on paper predicts clarity in the product. I treat documentation as a thinking tool, not a deliverable.</p></div>
+      <div class="pe-step"><b>1</b>Landing page for generic medicines</div>
+      <p class="pe-q">The idea: someone arrives and sees they can save. They wonder how, read two or three lines, see their own savings in a calculator, then hear from doctors so they trust it.</p>
+      <div class="gen-grid">
+        <div class="gen-left"><figure class="pe-fig dark" style="margin:0"><a href="assets/pharmeasy/gen-process.jpg" target="_blank" rel="noopener"><img src="assets/pharmeasy/gen-process.jpg" alt="Content outline, hand sketch and flow for the generics landing page" loading="lazy" /></a><figcaption><b>Outline, sketch and flow.</b> Tap to enlarge.</figcaption></figure></div>
+        <div class="gen-right">
+          <ol class="flow-steps">
+            <li><b>See the saving</b><span>51% savings, up front.</span></li>
+            <li><b>Read 2–3 lines</b><span>How it works, kept short.</span></li>
+            <li><b>Calculate your own</b><span>An interactive savings calculator.</span></li>
+            <li><b>Hear from doctors</b><span>A video that builds trust.</span></li>
+            <li><b>Start saving</b><span>A clear call to action.</span></li>
+          </ol>
+          <div class="dec-list">
+            <div><small>Decision</small><b>Add visuals of money or a hand</b><p>Made the saving more relatable and more wanted.</p></div>
+            <div><small>Decision</small><b>A “Start saving” call to action</b><p>Gave readers a direct reason to click.</p></div>
+            <div><small>Decision</small><b>A savings calculator</b><p>Seeing your own number makes you more likely to act.</p></div>
+            <div><small>Decision</small><b>Doctors explaining generics</b><p>Gave the page a more trustworthy feel.</p></div>
+          </div>
+
+      <figure class="pe-fig" style="margin-top:14px"><a href="assets/pharmeasy/gen-iter.jpg" target="_blank" rel="noopener"><img src="assets/pharmeasy/gen-iter.jpg" alt="Iterations of the generics landing page" loading="lazy" /></a><figcaption><b>Iterations.</b> From 51% savings on its own, to money and hand visuals with a “Start saving” call to action. Tap to enlarge.</figcaption></figure>
+        </div>
       </div>
-    </div>
+
+      <div class="pe-step"><b>2</b>Reminder card</div>
+      <p class="pe-q">Purely visual decisions: different colours, shadows and treatments. Small choices, all aimed at putting more emphasis on setting reminders and bringing people back to the platform.</p>
+      <figure class="pe-fig" style="margin-top:12px;max-width:980px"><a href="assets/pharmeasy/reminder.jpg" target="_blank" rel="noopener"><img src="assets/pharmeasy/reminder.jpg" alt="Reminder card colour variants and their placement in Order Details" loading="lazy" /></a><figcaption><b>Reminder card.</b> Colour and shadow variants, and how the card sits in Order Details. Tap to enlarge.</figcaption></figure>
+    </section>
+
+    <!-- C4 -->
+    <section class="pe-sec fade-up">
+      <span class="pe-k">Contribution 05</span>
+      <h2>Search strategy and zero-budget awareness</h2>
+      <p class="pe-lede">Competitor analysis raised a question: why does their search presence beat ours? I worked towards closing that gap, then helped spread awareness without spending money.</p>
+      <div class="pe-grid">
+        <div class="pe-card"><div class="pe-ic">SEO</div><h4>Search engine optimisation</h4><p>Studied why competitors rank better and built a strategy to work towards the same.</p></div>
+        <div class="pe-card"><div class="pe-ic">₹0</div><h4>No-cost marketing ideas</h4><p>A small task: ideas for promoting features with zero budget.</p></div>
+        <div class="pe-card"><div class="pe-ic">#</div><h4>Internal awareness</h4><p>Spread the word through internal channels like Slack, and offline through printed material and team meetings.</p></div>
+      </div>
+    </section>
 
     <div class="divider"></div>
     <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:16px;padding-bottom:48px;">
@@ -241,7 +330,7 @@
 
 <footer class="footer">
   <div class="footer-inner">
-    <div class="footer-left">Viha Nagarkatti 🛒</div>
+    <div class="footer-left">Viha Nagarkatti</div>
     <ul class="footer-links">
       <li><a href="https://www.linkedin.com/in/viha-nagarkatti-382a371a8" target="_blank">LinkedIn</a></li>
       <li><a href="mailto:vihanagarkatti@gmail.com">Email</a></li>
@@ -250,9 +339,10 @@
   </div>
 </footer>
 
-<div class="chat-announce" id="chatAnnounce"><button class="announce-dismiss" id="announceDismiss">✕</button><span class="announce-headline">💊 PharmEasy</span><p class="announce-body">Questions about this role?</p><button class="announce-cta" id="announceCta">ask us →</button></div>
-<button class="chat-toggle" id="chatToggle">🛒</button>
-<div class="chat-panel" id="chatPanel"><div class="chat-header"><span class="chat-header-icon">🧾</span><span>Store Assistant</span><button class="chat-close" id="chatClose">✕</button></div><div class="chat-messages" id="chatMessages"></div><div class="chat-input-row"><input class="chat-input" id="chatInput" type="text" placeholder="Ask about this role…" autocomplete="off" /><button class="chat-send" id="chatSend">↑</button></div></div>
+<!-- ══ INFORMATION DESK (chatbot), logic lives in main.js ══ -->
+<div class="chat-announce" id="chatAnnounce"><button class="announce-dismiss" id="announceDismiss" aria-label="Dismiss">✕</button><span class="announce-headline">Need help finding something?</span><p class="announce-body">Ask me about projects, experience, skills or how to reach Viha.</p><button class="announce-cta" id="announceCta">Ask me anything →</button></div>
+<button class="chat-toggle" id="chatToggle" aria-label="Ask me anything about Viha. Open chat"><span class="ct-icon" aria-hidden="true">?</span><span class="ct-label">Ask me anything <small>(about Viha)</small></span></button>
+<div class="chat-panel" id="chatPanel" role="dialog" aria-label="Ask me anything about Viha"><div class="chat-header"><span class="chat-header-icon" aria-hidden="true">?</span><div>Ask me anything <span class="ask-sub">(about Viha)</span><small>Projects, skills, experience, contact</small></div><button class="chat-close" id="chatClose" aria-label="Close chat">✕</button></div><div class="chat-messages" id="chatMessages"></div><div class="chat-input-row"><input class="chat-input" id="chatInput" type="text" placeholder="Ask about projects, tools, availability…" autocomplete="off" aria-label="Type your question" /><button class="chat-send" id="chatSend" aria-label="Send">↑</button></div></div>
 
 <script src="main.js"></script>
 </body>
