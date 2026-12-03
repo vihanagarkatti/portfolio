@@ -52,7 +52,7 @@ const botFlows = {
       chips: ["See her projects", "What's her experience?"]
     },
     "intern": {
-      text: "Viha is seeking Product Design internships for Summer 2027 in the US. Target companies: Google, Meta, Figma, Airbnb, Duolingo, Adobe, Capital One and more.",
+      text: "Viha is seeking Product Design internships for Summer 2027 in the US.",
       link: { label: "See her work →", url: "projects.html" },
       chips: ["Contact her", "Her experience so far"]
     },
@@ -154,7 +154,7 @@ const botFlows = {
       chips: ["About Viha", "Contact her"]
     },
     "umd": {
-      text: "Viha is currently at the University of Maryland (UMD) pursuing her MS in HCI, graduating 2028. Being in the US makes her well-positioned for Summer 2027 internships at companies like Google, Meta, Figma, and Airbnb.",
+      text: "Viha is currently at the University of Maryland (UMD) pursuing her MS in HCI, graduating 2028. Being in the US makes her well-positioned for Summer 2027 internships.",
       chips: ["Is she available?", "Contact her"]
     },
     "master": {
@@ -198,7 +198,7 @@ const botFlows = {
       chips: ["See her projects", "Contact her"]
     },
     "remember": {
-      text: "The grocery store theme is intentional, Viha genuinely loves browsing stores and wanted the portfolio to feel like an experience, not a gallery. The chatbot, hand-drawn aesthetic, and case study depth are deliberate signals: this is a designer who sweats the details.",
+      text: "The grocery store theme is intentional, Viha genuinely loves browsing stores and wanted the portfolio to feel like an experience, not a gallery. The chatbot and case study depth are deliberate signals: this is a designer who sweats the details.",
       chips: ["See her projects", "Contact her"]
     },
     "passionate": {
@@ -264,7 +264,7 @@ const botFlows = {
       chips: ["See Digital India Corp", "See PharmEasy work"]
     },
     "polish": {
-      text: "Viha's visual design is clean and considered. Her Figma screens (Aashray, Ara, Techie, PharmEasy) are high-fidelity and production-realistic. The portfolio itself, consistent type scale, intentional colour system, hand-drawn details, is a live demonstration of her visual sensibility.",
+      text: "Viha's visual design is clean and considered. Her Figma screens (Aashray, Ara, Techie, PharmEasy) are high-fidelity and production-realistic. The portfolio itself, consistent type scale, intentional colour system, is a live demonstration of her visual sensibility.",
       chips: ["See her projects"]
     },
     "impact": {
@@ -331,7 +331,7 @@ const botFlows = {
 
     /* ABOUT */
     "about": {
-      text: "Viha is an interaction designer based in Bengaluru, she thinks in systems, builds in Figma, and has a soft spot for hand-drawn things (as you can see). Published researcher, crochet business owner, photography enthusiast.",
+      text: "Viha is an interaction designer based in Bengaluru, she thinks in systems, builds in Figma. Published researcher, crochet business owner, photography enthusiast.",
       link: { label: "Full about page →", url: "about.html" },
       chips: ["Her design philosophy", "Contact her"]
     },
@@ -343,38 +343,6 @@ const botFlows = {
     "graduat": {
       text: "Viha is graduating in 2026 from her Interaction Design degree in Bengaluru, India. She's actively seeking Summer 2027 internships in the US to bridge into a full-time product design role.",
       chips: ["See her projects", "Contact her"]
-    },
-
-    /* TARGET COMPANIES */
-    "google": {
-      text: "Google is at the top of Viha's list. Her human-centred, research-first approach maps well to how Google's design teams work. Best projects to look at: Ara (complex safety systems) and Aashray (social impact).",
-      link: { label: "See Ara →", url: "ara.html" },
-      chips: ["See Aashray", "Contact her"]
-    },
-    "meta": {
-      text: "Meta is on Viha's target list. Her work on multi-user social systems (Ara's meet-up verification, Aashray's caregiver flows) translates well to social product design at Meta's scale.",
-      link: { label: "See Ara →", url: "ara.html" },
-      chips: ["See Aashray", "Contact her"]
-    },
-    "figma company": {
-      text: "Figma is Viha's dream company, she lives in the tool daily and has strong opinions about design tooling UX. Her conversational UI work (Techie) and design systems experience (PharmEasy) are particularly relevant.",
-      link: { label: "See Techie →", url: "techie.html" },
-      chips: ["See PharmEasy work", "Contact her"]
-    },
-    "airbnb": {
-      text: "Airbnb is on Viha's list, the Ara project (solo travel safety, safety mapping, verified meet-ups) is directly relevant to the travel + trust + community product space Airbnb operates in.",
-      link: { label: "See Ara →", url: "ara.html" },
-      chips: ["Contact her"]
-    },
-    "duolingo": {
-      text: "Duolingo is on Viha's target list. Her conversational UX experience (Techie) and her design philosophy around reducing friction and increasing accessibility are a strong match for Duolingo's product culture.",
-      link: { label: "See Techie →", url: "techie.html" },
-      chips: ["Contact her", "See all projects"]
-    },
-    "capital one": {
-      text: "Capital One is on Viha's list. Her research work at PharmEasy (designing for 50+ users, complex multi-flow journeys) and her service design skills translate well to fintech UX challenges.",
-      link: { label: "See PharmEasy work →", url: "exp-pharmeasy.html" },
-      chips: ["Contact her"]
     },
 
     /* GENERIC NAVIGATION */
@@ -426,7 +394,7 @@ const KB = [
   { k:["ai","artificial intelligence","chatgpt","llm","machine learning","generative"], text:"She is interested in how AI can fit into human centred products, and designs AI features around clarity and user control.", chips:["Her projects","Her process"] },
   { k:["hobby","hobbies","interest","interests","fun","crochet","photograph","sketch","personal","outside work","free time","art"], text:"Outside design she crochets, takes photographs and sketches. You can see more on the Personal page.", link:{label:"Personal →",url:"personal.html"}, chips:["Her projects","Contact her"] },
   { k:["grocery","supermarket","theme","why this site","website","portfolio built","cozy","aisle","shelf"], text:"The portfolio is a cozy supermarket. Each aisle holds something different: projects, experience, about and personal. It makes browsing feel like a visit.", chips:["Her projects","Her experience"] },
-  { k:["company","companies","target","dream","google","airbnb","duolingo","capital one","figma company"], text:"She is aiming for product design internships at companies such as Google, Meta, Figma, Airbnb, Duolingo, Adobe and Capital One.", link:L_MAIL, chips:["Is she available?","Resume"] },
+  { k:["company","companies","target","dream","google","airbnb","duolingo","capital one","figma company"], text:"She is looking for Summer 2027 product design internships in the US.", link:L_MAIL, chips:["Is she available?","Resume"] },
   { k:["team","collaborat","stakeholder","engineer","developer","cross-functional","communication"], text:"She works closely with product managers, engineers and researchers, and explains her decisions clearly to each of them.", chips:["Her experience","Her process"] },
   { k:["name","age","old","pronounce"], text:"Her name is Viha Nagarkatti.", chips:["About her","Contact her"] },
   { k:["hello","hi ","hey","howdy","good morning","good afternoon","thanks","thank you","bye"], text:"Hi there! Ask me about Viha's projects, experience, education, tools or availability.", chips:["Her projects","Her experience","Is she available?"] }
