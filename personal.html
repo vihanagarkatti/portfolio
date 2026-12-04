@@ -118,6 +118,10 @@
     }
     .currently-item-label { font-size: 0.68rem; font-family: var(--font-mono); color: var(--mid); text-transform: uppercase; letter-spacing: 0.08em; margin-bottom: 6px; display: block; }
     .currently-item-value { font-size: 0.88rem; font-weight: 500; }
+    .currently-grid { grid-template-columns: repeat(6, 1fr); }
+    .currently-item { grid-column: span 2; }
+    .currently-item:nth-child(n+4) { grid-column: span 3; }
+    @media (max-width: 700px) { .currently-grid { grid-template-columns: repeat(2, 1fr); } .currently-item, .currently-item:nth-child(n+4) { grid-column: span 1; } .currently-item:last-child { grid-column: span 2; } }
 
     @media (max-width: 768px) {
       .about-grid { grid-template-columns: 1fr; gap: 32px; }
@@ -146,8 +150,8 @@
     <a href="index.html" class="nav-logo"><span class="nav-logo-dot"></span>Viha's Portfolio</a>
     <ul class="nav-links">
       <li><a href="index.html?home=1">Home</a></li>
-      <li><a href="projects.html">Projects</a></li>
       <li><a href="work.html">Experience</a></li>
+      <li><a href="projects.html">Projects</a></li>
       <li><a href="about.html" >About</a></li>
       <li><a href="mailto:vihanagarkatti@gmail.com" class="nav-cta">Contact</a></li>
     </ul>
@@ -203,7 +207,7 @@
     <div class="currently-grid">
       <div class="currently-item">
         <span class="currently-item-label">Studying</span>
-        <div class="currently-item-value">MS HCI · University of Maryland · graduating 2028</div>
+        <div class="currently-item-value">MS in HCI · University of Maryland · graduating 2028</div>
       </div>
       <div class="currently-item">
         <span class="currently-item-label">Based in</span>
@@ -232,8 +236,8 @@
     <ul class="footer-links">
       <li><a href="https://www.linkedin.com/in/viha-nagarkatti-382a371a8" target="_blank">LinkedIn</a></li>
       <li><a href="mailto:vihanagarkatti@gmail.com">Email</a></li>
-      <li><a href="projects.html">Projects</a></li>
       <li><a href="work.html">Experience</a></li>
+      <li><a href="projects.html">Projects</a></li>
     </ul>
   </div>
 </footer>

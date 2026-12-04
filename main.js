@@ -145,7 +145,7 @@ const botFlows = {
       chips: ["Her other internships", "See her projects"]
     },
     "nuava": {
-      text: "At Nuava (Jun–Jul 2024), Viha was the sole designer on a 0→1 web app for school sports coaches, replacing spreadsheet chaos with fixture scheduling, tournament brackets, and student performance dashboards. Benchmarked PlayHQ and SportEasy, worked directly with engineers.",
+      text: "At Nuava (Jun–Jul 2023), Viha led design as the sole designer on a 0→1 web app for school sports coaches, replacing spreadsheet chaos with fixture scheduling, tournament brackets, and student performance dashboards. Benchmarked PlayHQ and SportEasy, worked directly with engineers.",
       link: { label: "Read full breakdown →", url: "exp-nuava.html" },
       chips: ["Her other internships", "See her projects"]
     },
@@ -167,7 +167,7 @@ const botFlows = {
       chips: ["Tell me about PharmEasy", "See her projects"]
     },
     "work": {
-      text: "Viha has worked across 5 organisations: Wayground (ed-tech), PharmEasy (health tech), IISc (academic publishing), Nuava (sports tech), and Digital India Corporation (government). She's now an HCI Master's student at the University of Maryland.",
+      text: "Viha has worked across 5 organisations: Wayground (ed-tech), PharmEasy (health tech), IISc (academic publishing), Nuava (sports tech), and Digital India Corporation (government). She's now an MS in HCI student at the University of Maryland.",
       link: { label: "Full work history →", url: "work.html" },
       chips: ["Tell me about PharmEasy", "See her projects"]
     },
@@ -180,7 +180,7 @@ const botFlows = {
        ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ */
 
     "who is": {
-      text: "Viha Nagarkatti is a product designer and HCI Master's student at the University of Maryland. Research-first, published in Springer, presented at Cambridge. She's worked across health tech, government UX, ed-tech, and social impact. Seeking Summer 2027 internships in the US.",
+      text: "Viha Nagarkatti is a product designer and MS in HCI student at the University of Maryland. Research-first, published in Springer, presented at Cambridge. She's worked across health tech, government UX, ed-tech, and social impact. Seeking Summer 2027 internships in the US.",
       link: { label: "See her full story →", url: "about.html" },
       chips: ["See her projects", "Her experience", "Contact her"]
     },
@@ -276,7 +276,7 @@ const botFlows = {
       chips: ["See her experience", "Contact her"]
     },
     "interview": {
-      text: "If you're asking whether Viha is worth interviewing, yes. Published research, 5 real internship/consulting roles, social impact work, and she's doing her MS HCI at University of Maryland. She'd love to talk.",
+      text: "If you're asking whether Viha is worth interviewing, yes. Published research, 5 real internship/consulting roles, social impact work, and she's doing her MS in HCI at University of Maryland. She'd love to talk.",
       link: { label: "Email her now →", url: "mailto:vihanagarkatti@gmail.com" },
       chips: ["See her projects", "LinkedIn"]
     },

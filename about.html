@@ -118,6 +118,10 @@
     }
     .currently-item-label { font-size: 0.68rem; font-family: var(--font-mono); color: var(--mid); text-transform: uppercase; letter-spacing: 0.08em; margin-bottom: 6px; display: block; }
     .currently-item-value { font-size: 0.88rem; font-weight: 500; }
+    .currently-grid { grid-template-columns: repeat(6, 1fr); }
+    .currently-item { grid-column: span 2; }
+    .currently-item:nth-child(n+4) { grid-column: span 3; }
+    @media (max-width: 700px) { .currently-grid { grid-template-columns: repeat(2, 1fr); } .currently-item, .currently-item:nth-child(n+4) { grid-column: span 1; } .currently-item:last-child { grid-column: span 2; } }
 
     @media (max-width: 768px) {
       .about-grid { grid-template-columns: 1fr; gap: 32px; }
@@ -133,8 +137,8 @@
     <a href="index.html" class="nav-logo"><span class="nav-logo-dot"></span>Viha's Portfolio</a>
     <ul class="nav-links">
       <li><a href="index.html?home=1">Home</a></li>
-      <li><a href="projects.html">Projects</a></li>
       <li><a href="work.html">Experience</a></li>
+      <li><a href="projects.html">Projects</a></li>
       <li><a href="about.html" class="active">About</a></li>
       <li><a href="mailto:vihanagarkatti@gmail.com" class="nav-cta">Contact</a></li>
     </ul>
@@ -157,14 +161,14 @@
       <span class="about-eyebrow">🍶 Hello there</span>
       <h1>I'm Viha Nagarkatti</h1>
 
-      <p>I'm a product designer and HCI Master's student at the University of Maryland, I think in systems and build in Figma.</p>
+      <p>I'm a product designer and MS in HCI student at the University of Maryland, I think in systems and build in Figma.</p>
 
       <p>I'm drawn to design problems that sit at the intersection of human behaviour and social impact, the kind where getting the details right actually matters. My work spans mobile apps, conversational UI, service design, and publication design, always grounded in real research before anything gets near a canvas.</p>
 
       <p>My research has been published in Springer and presented at Cambridge University, which still surprises me when I say it out loud. It's reinforced a conviction I hold strongly: <strong>design without evidence is decoration.</strong></p>
 
       <div class="about-fact-strip">
-        <span class="about-fact"><span class="about-fact-dot"></span>HCI Master's student · University of Maryland</span>
+        <span class="about-fact"><span class="about-fact-dot"></span>MS in HCI student · University of Maryland</span>
         <span class="about-fact"><span class="about-fact-dot"></span>Based in the US (College Park, MD)</span>
         <span class="about-fact"><span class="about-fact-dot"></span>Open to Summer 2027 internships</span>
         <span class="about-fact"><span class="about-fact-dot"></span>Published researcher</span>
@@ -234,7 +238,7 @@
     <div class="currently-grid">
       <div class="currently-item">
         <span class="currently-item-label">Studying</span>
-        <div class="currently-item-value">MS HCI · University of Maryland · graduating 2028</div>
+        <div class="currently-item-value">MS in HCI · University of Maryland · graduating 2028</div>
       </div>
       <div class="currently-item">
         <span class="currently-item-label">Based in</span>
@@ -273,8 +277,8 @@
     <ul class="footer-links">
       <li><a href="https://www.linkedin.com/in/viha-nagarkatti-382a371a8" target="_blank">LinkedIn</a></li>
       <li><a href="mailto:vihanagarkatti@gmail.com">Email</a></li>
-      <li><a href="projects.html">Projects</a></li>
       <li><a href="work.html">Experience</a></li>
+      <li><a href="projects.html">Projects</a></li>
     </ul>
   </div>
 </footer>

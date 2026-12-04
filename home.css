@@ -695,3 +695,7 @@ html.js .store.show { transition: opacity 1s ease; }
 .ptag b{font:700 1.9rem/1 Caveat,'Comic Sans MS',cursive;color:var(--ink);letter-spacing:0}
 .ptag small{font:600 1.02rem/1.05 Caveat,'Comic Sans MS',cursive;color:rgba(14,28,58,.8);margin-top:4px}
 .product:hover .ptag,.product:focus-visible .ptag{transform:rotate(0deg) translateY(-8px)}
+
+.btn.outline{background:transparent;color:var(--accent);border-color:var(--accent)}
+.btn.solid{background:var(--accent);color:#fff;border-color:var(--accent)}
+.btn.outline:hover,.btn.solid:hover{box-shadow:3px 3px 0 var(--ink)}
