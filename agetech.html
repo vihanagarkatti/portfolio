@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Older Adults and ChatGPT | Viha Nagarkatti</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&family=Roboto:ital,wght@0,400;0,500;0,700;0,900;1,400&family=Space+Grotesk:wght@500;600;700&family=Nunito:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <style>
+:root{--ag:#0f766e;--ag-bg:#e6f4f1;--bad:#fdecec;--good:#e8f5ea}
+.ag-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:12px;margin:26px 0 8px}
+.ag-stat{border:1.5px solid var(--faint);border-radius:8px;background:var(--paper);padding:14px 16px}
+.ag-stat b{display:block;font-size:1.7rem;line-height:1.1;color:var(--ag);font-weight:800}
+.ag-stat span{font-size:.74rem;color:var(--mid);line-height:1.35;display:block;margin-top:4px}
+.ag-hero{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:26px 0 0;align-items:start}
+.ag-hero figure{margin:0;border:1.5px solid var(--faint);border-radius:8px;overflow:hidden;background:#fff}
+.ag-hero img{width:100%;display:block}
+.ag-hero figcaption{font-size:.74rem;line-height:1.4;color:var(--mid);padding:8px 12px;border-top:1px solid var(--faint)}
+.ag-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px;margin:22px 0}
+.ag-card{border:1.5px solid var(--faint);border-radius:8px;padding:16px 18px;background:var(--paper)}
+.ag-card .k{font-family:var(--font-mono);font-size:.64rem;letter-spacing:.1em;text-transform:uppercase;color:var(--ag);display:block;margin-bottom:6px;font-weight:700}
+.ag-card h4{font-size:.9rem;margin:0 0 6px}
+.ag-card p{font-size:.82rem;color:var(--mid);line-height:1.55;margin:0}
+.ag-steps{display:grid;grid-template-columns:repeat(5,1fr);gap:0;margin:24px 0;border:1.5px solid var(--faint);border-radius:8px;overflow:hidden}
+.ag-steps div{padding:14px 14px 16px;border-right:1.5px solid var(--faint);background:var(--paper)}
+.ag-steps div:last-child{border-right:0}
+.ag-steps b{display:block;font-family:var(--font-mono);font-size:.64rem;letter-spacing:.1em;text-transform:uppercase;color:var(--ag);margin-bottom:6px}
+.ag-steps h4{font-size:.88rem;margin:0 0 4px}
+.ag-steps p{font-size:.76rem;color:var(--mid);margin:0;line-height:1.45}
+.ag-table{width:100%;border-collapse:separate;border-spacing:0;margin:18px 0;font-size:.8rem;border:1.5px solid var(--faint);border-radius:8px;overflow:hidden;background:#fff}
+.ag-table th{background:var(--ink);color:#fff;text-align:left;font-weight:600;font-size:.72rem;letter-spacing:.04em;padding:10px 12px}
+.ag-table td{padding:10px 12px;border-top:1px solid var(--faint);vertical-align:top;line-height:1.5;color:var(--ink)}
+.ag-table td:first-child{font-weight:700;white-space:nowrap}
+.tw{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.tw .ag-table{min-width:640px}
+.chip{display:inline-block;font-size:.68rem;font-weight:700;padding:3px 9px;border-radius:999px;margin:0 4px 4px 0;white-space:nowrap}
+.chip.ok{background:var(--good);color:#1f5a2c}.chip.help{background:#fff4d6;color:#7a5a12}.chip.alt{background:#e3ecff;color:#24468a}.chip.no{background:var(--bad);color:#7a2a2a}.chip.na{background:#eee;color:#555}
+.sev{display:inline-block;font-family:var(--font-mono);font-size:.7rem;font-weight:700;padding:3px 9px;border-radius:6px;background:var(--ink);color:#fff}
+.sev.s2{background:#8a6d1d}.sev.s4{background:#a02828}
+.ag-prob{border:1.5px solid var(--faint);border-radius:12px;padding:22px 22px 8px;margin:26px 0;background:#fff}
+.ag-prob h3{font-size:1.12rem;margin:0 0 10px;line-height:1.3}
+.ag-prob .meta{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:14px;font-size:.76rem;color:var(--mid)}
+.ag-prob .meta .n{font-family:var(--font-mono);font-weight:700;color:var(--ag);letter-spacing:.08em;text-transform:uppercase}
+.ag-prob p.w{font-size:.88rem;line-height:1.65;color:rgba(12,16,22,.78);margin:0 0 12px}
+.ag-prob p.w b{color:var(--ink)}
+.heur{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 16px}
+.heur span{font-size:.7rem;background:var(--ag-bg);color:#0b4f49;border-radius:6px;padding:4px 8px;line-height:1.3}
+.ba{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:16px 0;align-items:start}
+.ba.one{grid-template-columns:1fr}
+.ba .col h5{font-family:var(--font-mono);font-size:.66rem;letter-spacing:.1em;text-transform:uppercase;margin:0 0 8px}
+.ba .before h5{color:#a02828}.ba .after h5{color:#1f7a37}
+.ba figure{margin:0 0 10px;border:1.5px solid var(--faint);border-radius:8px;overflow:hidden;background:#fff}
+.ba img{width:100%;display:block}
+.ba figcaption{font-size:.72rem;color:var(--mid);padding:7px 11px;border-top:1px solid var(--faint);line-height:1.4}
+.ba .before figure{border-color:#f0c6c6}.ba .after figure{border-color:#bfe0c5}
+.call{list-style:none;margin:6px 0 4px;padding:0;counter-reset:c}
+.call li{counter-increment:c;display:flex;gap:10px;font-size:.78rem;line-height:1.45;color:var(--mid);margin:0 0 7px}
+.call li::before{content:counter(c);flex:0 0 20px;height:20px;border-radius:50%;background:#1f9a43;color:#fff;font-size:.68rem;font-weight:700;display:grid;place-items:center;margin-top:1px}
+.call li b{color:var(--ink)}
+.fixes{margin:4px 0 16px;padding-left:18px;font-size:.84rem;line-height:1.6;color:rgba(12,16,22,.78)}
+.fixes b{color:var(--ink)}
+.ag-quote{border-left:3px solid var(--ag);padding:4px 0 4px 16px;margin:0}
+.ag-quote p{font-size:1.02rem;line-height:1.45;margin:0 0 6px;font-weight:600;color:var(--ink)}
+.ag-quote span{font-size:.74rem;color:var(--mid)}
+.ag-quotes{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:22px;margin:24px 0}
+.ag-split{display:grid;grid-template-columns:minmax(0,260px) 1fr;gap:24px;align-items:start;margin:22px 0}
+.ag-split img{width:100%;display:block;border-radius:10px;border:1.5px solid var(--faint)}
+.ag-ava{display:grid;grid-template-columns:1fr 28px 1.4fr;gap:10px;align-items:stretch;margin:14px 0}
+.ag-ava>div{border-radius:8px;padding:14px 16px;font-size:.84rem;line-height:1.55}
+.ag-ava .a{background:var(--ag-bg);border:1.5px solid #b9e0da;color:#0b4f49}
+.ag-ava .b{background:#fff;border:1.5px solid var(--faint)}
+.ag-ava small{display:block;font-family:var(--font-mono);font-size:.62rem;letter-spacing:.1em;text-transform:uppercase;margin-bottom:5px;opacity:.8}
+.ag-ava .ar{display:grid;place-items:center;color:var(--ag);font-weight:700;padding:0;background:none;border:0}
+.ag-ava .verdict{display:inline-block;font-size:.7rem;font-weight:700;padding:2px 9px;border-radius:999px;background:var(--ink);color:#fff;margin-bottom:6px}
+.ag-note{background:#fff7e0;border:1.5px dashed #d9b64a;border-radius:8px;padding:14px 18px;font-size:.84rem;line-height:1.6;color:#5c4710;margin:22px 0}
+.ag-note b{color:#3f3008}
+@media(max-width:820px){.ag-steps{grid-template-columns:1fr 1fr}.ag-steps div{border-bottom:1.5px solid var(--faint)}.ba{grid-template-columns:1fr}.ag-hero{grid-template-columns:1fr}.ag-split{grid-template-columns:1fr}}
+@media(max-width:640px){.ag-ava{grid-template-columns:1fr}.ag-ava .ar{display:none}.ag-steps{grid-template-columns:1fr}.ag-prob{padding:16px 14px 4px}}
+</style>
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo"><span class="nav-logo-dot"></span>Viha's Portfolio</a>
+    <ul class="nav-links">
+      <li><a href="index.html?home=1">Home</a></li>
+      <li><a href="work.html">Experience</a></li>
+      <li><a href="projects.html" class="active">Projects</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="mailto:vihanagarkatti@gmail.com" class="nav-cta">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<div class="page">
+  <a href="projects.html" class="back-link">
+    <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M10 12L6 8l4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+    Back to projects
+  </a>
+
+  <header class="cs-hero fade-up">
+    <div class="cs-meta">
+      <span class="tag tag-filled" style="background:#0f766e;border-color:#0f766e;">Usability Research</span>
+      <span class="tag tag-outline">Accessibility</span>
+      <span class="tag tag-soft">Course project</span>
+      <span class="tag tag-soft">Nov 2026</span>
+    </div>
+    <h1 class="cs-title">Older Adults and ChatGPT</h1>
+    <p class="cs-subtitle">Where adults 50+ get stuck in an AI tool, and the small interface changes that would help them find what is already there.</p>
+
+    <div class="label-strip"><div><small>Type</small><b>Expert review + remote usability testing</b></div><div><small>Audience</small><b>Adults 50+</b></div><div><small>My role</small><b>Research and design</b></div><div><small>Time</small><b>2 weeks, course project</b></div><div><small>Tools</small><b>FigJam, ChatGPT, Zoom</b></div></div>
+
+    <div class="ag-stats">
+      <div class="ag-stat"><b>5</b><span>remote sessions, Nov 7 to 9</span></div>
+      <div class="ag-stat"><b>50-73</b><span>age range of participants</span></div>
+      <div class="ag-stat"><b>6</b><span>scenarios in the expert review</span></div>
+      <div class="ag-stat"><b>3</b><span>tasks, tailored to each person</span></div>
+      <div class="ag-stat"><b>7</b><span>problems found, 2 of them new</span></div>
+      <div class="ag-stat"><b>5 of 5</b><span>expert review problems confirmed by testing</span></div>
+    </div>
+
+    <div class="ag-hero">
+      <figure><img src="assets/agetech/p1_after.jpg" alt="Photo and file options, labeled and up front" loading="lazy"><figcaption>Photo and file options, labeled and up front</figcaption></figure>
+      <figure><img src="assets/agetech/p3_after.jpg" alt="Voice: labeled controls and a big status line" loading="lazy"><figcaption>Voice: labeled controls and a big status line</figcaption></figure>
+      <figure><img src="assets/agetech/p2_after.jpg" alt="Sources: a banner on every answer" loading="lazy"><figcaption>Sources: a banner on every answer</figcaption></figure>
+    </div>
+  </header>
+
+  <div class="cs-body">
+
+    <div class="cs-section fade-up">
+      <span class="cs-section-label">01 · The question</span>
+      <h2>Can older adults find what ChatGPT can do?</h2>
+      <div class="two-col">
+        <p>ChatGPT looks like one text box, but a lot of capability sits behind icons, menus and settings. I wanted to see how adults 50+ meet that, using the free plan and a focus on everyday features.</p>
+        <p>I studied six features: voice conversations, camera and file upload, web search and sources, memory and privacy controls, scheduled tasks, and interactive answers.</p>
+      </div>
+      <div class="ag-grid">
+        <div class="ag-card"><span class="k">Discoverability</span><h4>Do they know it exists?</h4><p>Can people find a feature from the main screen without help?</p></div>
+        <div class="ag-card"><span class="k">Mental models</span><h4>Search engine, person or tool?</h4><p>How does that shape the way they phrase a request?</p></div>
+        <div class="ag-card"><span class="k">Trust</span><h4>Do they check?</h4><p>Do people accept answers as fact, or look for sources?</p></div>
+        <div class="ag-card"><span class="k">Recovery</span><h4>When it goes wrong</h4><p>Do they know how to rephrase, edit or regenerate?</p></div>
+        <div class="ag-card"><span class="k">Privacy</span><h4>What is remembered?</h4><p>Does it change what they are willing to share?</p></div>
+        <div class="ag-card"><span class="k">Readability</span><h4>Can they see and tap it?</h4><p>Icons, text size and touch targets for weaker eyesight and less familiarity with app conventions.</p></div>
+      </div>
+    </div>
+
+    <div class="cs-section fade-up">
+      <span class="cs-section-label">02 · My assumptions</span>
+      <h2>What I believed before testing</h2>
+      <p>I wrote my assumptions down before the sessions so I could check them afterwards. The answers are in section 09.</p>
+      <div class="ag-grid">
+        <div class="ag-card"><span class="k">Assumption 1</span><h4>It is just Google</h4><p>They think of it as a search engine and stick to a short question and answer.</p></div>
+        <div class="ag-card"><span class="k">Assumption 2</span><h4>Too much control scares them</h4><p>Lots of user control over the interface puts them off.</p></div>
+        <div class="ag-card"><span class="k">Assumption 3</span><h4>It is never one question</h4><p>People must put a need into words, judge the reply and steer over several turns, often without knowing which features could help.</p></div>
+        <div class="ag-card"><span class="k">Assumption 4</span><h4>Do they befriend it?</h4><p>Do they share their concerns, emotions and problems with ChatGPT?</p></div>
+      </div>
+    </div>
+
+    <div class="cs-section fade-up">
+      <span class="cs-section-label">03 · Who I designed for</span>
+      <h2>Occasional users who know only a small part of it</h2>
+      <p>Adults roughly 45 to 75 who have tried ChatGPT or are curious, but are not heavy daily users. Those still working often meet it through a job or their children. Retired users come to it out of curiosity, for hobbies or for everyday questions.</p>
+      <div class="ag-grid">
+        <div class="ag-card"><span class="k">Experience</span><h4>Used to visible buttons</h4><p>Confident with email, search, video calls and banking apps, but not with open-ended typing or speaking.</p></div>
+        <div class="ag-card"><span class="k">Confidence</span><h4>Unsure what they are "allowed" to ask</h4><p>Worried about asking the wrong way. Less likely to explore hidden menus or long-press icons.</p></div>
+        <div class="ag-card"><span class="k">Device</span><h4>Phone first</h4><p>Often with large text or display zoom, sometimes with reading glasses. Short sessions at home, at a desk or on the go.</p></div>
+        <div class="ag-card"><span class="k">Plan</span><h4>Free plan</h4><p>They may see upgrade prompts and usage limits.</p></div>
+      </div>
+    </div>
+
+    <div class="cs-section fade-up">
+      <span class="cs-section-label">04 · Process</span>
+      <h2>From planning to proposed fixes</h2>
+      <div class="ag-steps">
+        <div><b>Step 1</b><h4>Plan</h4><p>Six features, six scenarios, a prepared test account.</p></div>
+        <div><b>Step 2</b><h4>Expert review</h4><p>Nielsen's 10 heuristics, Shneiderman's 8 Golden Rules, two passes.</p></div>
+        <div><b>Step 3</b><h4>Usability test</h4><p>5 think-aloud sessions on Zoom, Nov 7 to 9.</p></div>
+        <div><b>Step 4</b><h4>Synthesize</h4><p>7 problems, each rated for severity.</p></div>
+        <div><b>Step 5</b><h4>Redesign</h4><p>Wireframes with call-outs for each fix.</p></div>
+      </div>
+      <h3 style="margin:26px 0 8px;font-size:1.05rem">Six everyday scenarios</h3>
+      <div class="ag-grid">
+        <div class="ag-card"><span class="k">Photo</span><h4>Diagnose an error from a photo</h4></div>
+        <div class="ag-card"><span class="k">Plan</span><h4>Plan a family visit</h4></div>
+        <div class="ag-card"><span class="k">Writing</span><h4>Write a difficult email</h4></div>
+        <div class="ag-card"><span class="k">Voice</span><h4>Get hands-free cooking help</h4></div>
+        <div class="ag-card"><span class="k">Schedule</span><h4>Set a reminder</h4></div>
+        <div class="ag-card"><span class="k">Privacy</span><h4>Check what ChatGPT remembers</h4></div>
+      </div>
+    </div>
+
+    <div class="cs-section fade-up">
+      <span class="cs-section-label">05 · A design decision</span>
+      <h2>Keeping participants safe</h2>
+      <p>Every scenario used a story I prepared in advance, such as a printed photo of an error code, a fictional family and budget, and a fictional contractor. They ran on a test account I set up, so nobody signed in to their own account or revealed real details.</p>
+      <div class="ag-ava">
+        <div class="a"><small>In scope</small>Voice, camera and uploads, web search and sources, memory and privacy controls, scheduled tasks, interactive answers.</div>
+        <div class="ar">→</div>
+        <div class="b"><small>Left out on purpose</small>The Health tab and medical questions. Finances, credit scores and bank accounts. Connected apps such as Gmail and Calendar. Completing bookings or purchases. Selfie-based try-on. Paid-only features. Participants' own chat history, memories and settings.</div>
+      </div>
+      <p style="margin-top:14px">I also recorded the app version and date of every session, because ChatGPT changes almost every week.</p>
+    </div>
+
+    <div class="cs-section fade-up">
+      <span class="cs-section-label">06 · Expert review</span>
+      <h2>I walked through it like a first-time older user</h2>
+      <div class="two-col">
+        <p>I used Nielsen's 10 usability heuristics as the main set and Shneiderman's 8 Golden Rules as a second check. I also looked at every screen through an older-adult lens: weaker near vision, less precise touch and less familiarity with long-press, swipe and unlabeled icons.</p>
+        <p>Why these? Nielsen pinpoints where an interface fails, and several heuristics map to my questions about discoverability, trust, recovery and privacy. Shneiderman names some problems more precisely for this audience, such as reducing short-term memory load.</p>
+      </div>
+      <div class="ag-grid">
+        <div class="ag-card"><span class="k">Interface</span><h4>ChatGPT iOS app, free plan</h4><p>Web version checked where noted.</p></div>
+        <div class="ag-card"><span class="k">Passes</span><h4>Two passes</h4><p>First by task flow. Second screen by screen, against all ten heuristics.</p></div>
+        <div class="ag-card"><span class="k">Severity</span><h4>Nielsen's 0 to 4 scale</h4><p>0 not a problem, 1 cosmetic, 2 minor, 3 major, 4 catastrophe.</p></div>
+      </div>
+      <h3 style="margin:26px 0 6px;font-size:1.05rem">What the review found</h3>
+      <p>The most serious problems for users 50+ were hidden memory and missing source signals, because they undermine trust. The rest blocked discovery of features this group would value most.</p>
+      <div class="tw"><table class="ag-table">
+        <tr><th>Problem</th><th>Main heuristics</th><th>Severity</th><th>Key fix</th></tr>
+        <tr><td>Memory saves quietly, controls buried</td><td>Nielsen #1, #3, #6</td><td><span class="sev s4">4</span></td><td>Inline "Remembered" notice, labeled private chat</td></tr>
+        <tr><td>Sources and reliability easy to miss</td><td>Nielsen #1, #9, #10</td><td><span class="sev">3 to 4</span></td><td>Source banner and a "Double-check this" button</td></tr>
+        <tr><td>Photo and file options hidden behind "+"</td><td>Nielsen #6, #2</td><td><span class="sev">3</span></td><td>Labeled shortcut buttons on a new chat</td></tr>
+        <tr><td>Dictation and voice icons look alike</td><td>Nielsen #4, #1, #5</td><td><span class="sev">3</span></td><td>Text labels and a large voice status line</td></tr>
+        <tr><td>Small unlabeled icons, hidden Edit</td><td>Nielsen #6, #3, #7, #8</td><td><span class="sev">3</span></td><td>Labeled, larger actions and a visible Edit</td></tr>
+      </table></div>
+      <h3 style="margin:26px 0 6px;font-size:1.05rem">Small things I noticed</h3>
+      <div class="ag-grid">
+        <div class="ag-card"><span class="k">Jargon</span><h4>Model picker names</h4><p>"Instant," "Medium" and "Think" do not say what changes for the user. Plain words like "Quick answer" would help. (Nielsen #2)</p></div>
+        <div class="ag-card"><span class="k">Feedback</span><h4>Weak reminder confirmation</h4><p>It is not obvious where to find, edit or cancel a reminder, and the free plan's limit only shows once reached. (Nielsen #1, #9)</p></div>
+        <div class="ag-card"><span class="k">Tone</span><h4>Limits read like errors</h4><p>Free plan upgrade and limit messages interrupt tasks and can look like errors to less confident users. (Nielsen #8, #9)</p></div>
+        <div class="ag-card"><span class="k">Accessibility</span><h4>Large text</h4><p>Checking that the layout holds up at a large phone text size, since many in this group rely on it.</p></div>
+      </div>
+      <h3 style="margin:26px 0 6px;font-size:1.05rem">Two things ChatGPT already does well</h3>
+      <div class="ag-grid">
+        <div class="ag-card"><span class="k">Positive 1</span><h4>Screenshot share pop-up</h4><p>When you take a screenshot, ChatGPT detects it and offers a pop-up that makes sharing easier.</p></div>
+        <div class="ag-card"><span class="k">Positive 2</span><h4>User control and options to choose from</h4><p>When planning a trip it asks short multiple-choice questions, such as budget per night, instead of making you write everything.</p></div>
+      </div>
+      <div class="ag-split">
+        <img src="assets/agetech/uber-simple-mode.jpg" alt="Uber's account menu with Simple mode, a simplified app for older adults, highlighted" loading="lazy">
+        <div class="ag-note"><b>An idea I tested against myself.</b> The easiest fix might be an option for older adults that makes the interface simpler, like Uber's "Simple mode." But I only found it by exploring, and many people never will, so it can be slightly counter-productive. That is why my fixes make the existing screen clearer instead of adding a hidden mode.</div>
+      </div>
+    </div>
+
+    <div class="cs-section fade-up">
+      <span class="cs-section-label">07 · Usability test</span>
+      <h2>Five people, three tasks, thinking aloud</h2>
+      <div class="two-col">
+        <p>I ran five one-on-one sessions remotely on Zoom, on November 7, 8 and 9, 2026. Participants thought aloud while I observed, took notes and asked short follow-up questions at the end. Three used the mobile or tablet app and two used the web version.</p>
+        <p>I recruited adults over 50 from my network, with a deliberate mix of experience: some had used ChatGPT, some were new. I also asked which apps they use day to day, so I could tailor task topics to what they already know. All names are pseudonyms.</p>
+      </div>
+      <div class="tw"><table class="ag-table">
+        <tr><th>Participant</th><th>Age</th><th>Role</th><th>Technical experience</th><th>AI and ChatGPT experience</th></tr>
+        <tr><td>P1 Daniel</td><td>50+ (declined to specify)</td><td>Businessman</td><td>High: email, digital forms, documents, spreadsheets. Usually uses a Mac.</td><td>Mostly Meta AI. Has used ChatGPT only a few times.</td></tr>
+        <tr><td>P2 Susan</td><td>56</td><td>Homemaker, helps with accounts and finance in her husband's business</td><td>Moderate to high. Prefers the ChatGPT iPhone app.</td><td>Regular ChatGPT user. Has taken short courses on how AI works.</td></tr>
+        <tr><td>P3 Robert</td><td>73</td><td>Retired. Sings and goes to the gym.</td><td>Basic to moderate: downloads and edits music, makes karaoke tracks, some video editing.</td><td>Little to none. First time using ChatGPT.</td></tr>
+        <tr><td>P4 Linda</td><td>50-55</td><td>Business owner and math teacher</td><td>Moderate to high.</td><td>Uses AI to solve math problems for students and to grow her business. Switches between Google's AI answers and ChatGPT.</td></tr>
+        <tr><td>P5 Carol</td><td>50-55</td><td>Works in a family business</td><td>High: comfortable with many apps and digital tools.</td><td>Never used ChatGPT before. Little exposure to AI.</td></tr>
+      </table></div>
+      <h3 style="margin:26px 0 6px;font-size:1.05rem">The three tasks</h3>
+      <p>Each task came from the common tasks in my planning and targets a problem from my expert review. I kept the goal the same and changed the topic to something each person cares about, so they could focus on how the app works instead of what to ask.</p>
+      <div class="tw"><table class="ag-table">
+        <tr><th>Task</th><th>Everyday goal</th><th>Feature it tests</th><th>What I wanted to see</th></tr>
+        <tr><td>1. Resolve an error</td><td>Understand a problem and decide whether it is safe to fix</td><td>Camera, screenshot and file upload, behind the "+"</td><td>Do users attach a photo or file, or type the problem out? Many real errors need a login, so I simulated one.</td></tr>
+        <tr><td>2. Plan a trip</td><td>A long weekend with a budget of about $1,200 for two, no driving and not much walking</td><td>Sources and hyperlinks</td><td>Do users notice and open sources, and recognize a hyperlink at all?</td></tr>
+        <tr><td>3. Make and save a list</td><td>Pick a dish for 8 people, one of them vegetarian, and save the ingredients in Notes</td><td>Copy, try again, edit, read aloud and feedback icons under each answer</td><td>Can users copy a long answer, and do they understand the unlabeled icons?</td></tr>
+      </table></div>
+      <div class="ag-grid">
+        <div class="ag-card"><span class="k">Tailored</span><h4>Task 1 for P4</h4><p>A math problem to solve instead of a website error, because she is a math teacher.</p></div>
+        <div class="ag-card"><span class="k">Tailored</span><h4>Task 3 for a finance fan</h4><p>One participant interested in finance asked for a list of stocks instead of a recipe.</p></div>
+        <div class="ag-card"><span class="k">Tailored</span><h4>Task 1 for P1</h4><p>Free exploration, since he was new to ChatGPT and adjusting to the setup.</p></div>
+      </div>
+      <div class="ag-ava">
+        <div class="b"><small>Before I tested the tasks</small>Some of my first drafts were not as clear as I thought, and hinted at the interface: they mentioned the camera or a copy button.</div>
+        <div class="ar">→</div>
+        <div class="a"><small>After I checked them against NN/g rules for task scenarios</small>I removed every interface hint and added realistic limits like budget, walking and number of guests. Tasks became realistic and actionable.</div>
+      </div>
+    </div>
+
+    <div class="cs-section fade-up">
+      <span class="cs-section-label">08 · Results</span>
+      <h2>Who finished, and how</h2>
+      <p>I scored each task as <span class="chip ok">Completed</span> <span class="chip help">Completed with help</span> <span class="chip alt">Completed another way</span> <span class="chip no">Partial or not completed</span>. Help meant I answered a question or gave a nudge.</p>
+
+      <h3 style="margin:22px 0 6px;font-size:1.02rem">Task 1: Resolve an error</h3>
+      <div class="tw"><table class="ag-table">
+        <tr><th>Who</th><th>Outcome</th><th>How they did it and what I noticed</th></tr>
+        <tr><td>P1</td><td><span class="chip na">Not scored</span></td><td>Free exploration. Preferred speaking to typing from the start.</td></tr>
+        <tr><td>P2</td><td><span class="chip ok">Completed</span></td><td>Attached an image, the only one to do so. She already knew where it was from earlier use.</td></tr>
+        <tr><td>P3</td><td><span class="chip ok">Completed</span></td><td>Typed the error out. Uses his own judgment and would not blindly trust ChatGPT. Unhurried and very direct.</td></tr>
+        <tr><td>P4</td><td><span class="chip ok">Completed</span></td><td>Typed the math problem even though it was in front of her. Has used the camera before, but says the attachment option is not obvious. Likes the suggested follow-up questions.</td></tr>
+        <tr><td>P5</td><td><span class="chip ok">Completed</span></td><td>Typed the error, then used suggested follow-ups. First-time user who found it helpful. Did not try a photo.</td></tr>
+      </table></div>
+
+      <h3 style="margin:22px 0 6px;font-size:1.02rem">Task 2: Plan a trip</h3>
+      <div class="tw"><table class="ag-table">
+        <tr><th>Who</th><th>Outcome</th><th>How they did it and what I noticed</th></tr>
+        <tr><td>P1</td><td><span class="chip help">With help</span></td><td>Started a voice conversation and waited for ChatGPT to speak first. The blue circle did not say he should talk. Slow loading made him impatient. The chat kept going after "Got it" and "Thanks" and only ended with "That's all for today." Enjoyed the map but asked me before clicking. Did not explore links.</td></tr>
+        <tr><td>P2</td><td><span class="chip ok">Completed</span> inside ChatGPT only</td><td>Typed the full plan in detail. Scrolled up 4 to 5 times without noticing the scroll-to-bottom button. Arrow icons helped her see links, underlines alone did not. Would keep refining with ChatGPT right up to booking.</td></tr>
+        <tr><td>P3</td><td><span class="chip ok">Completed</span></td><td>Typed the request. Unsure what the voice and dictation buttons do. Read every point line by line and asked ChatGPT how to verify the information.</td></tr>
+        <tr><td>P4</td><td><span class="chip no">Partial</span></td><td>Typed and kept the conversation going. Says starting voice is unclear and link underlines are hard to notice. Polite to the bot. The amount of information delighted her but distracted her: she forgot she needed a plan she could book.</td></tr>
+        <tr><td>P5</td><td><span class="chip ok">Completed</span></td><td>Typed, then explored by clicking, zooming and asking follow-ups. Says links and the map are not clickable enough.</td></tr>
+      </table></div>
+
+      <h3 style="margin:22px 0 6px;font-size:1.02rem">Task 3: Make a list and save it outside ChatGPT</h3>
+      <div class="tw"><table class="ag-table">
+        <tr><th>Who</th><th>Outcome</th><th>How they did it and what I noticed</th></tr>
+        <tr><td>P1</td><td><span class="chip help">With help</span></td><td>Used dictation but could not tell when it started: the gray sound-level dots were too faint. Then asked ChatGPT to "copy the entire thing and paste it in my notes." Highlighted a phrase and dictated a question about it, but ChatGPT did not use the highlighted text.</td></tr>
+        <tr><td>P2</td><td><span class="chip ok">Completed</span></td><td>Asked for the list in a copy-ready format, then copied it. The copy icon at the end of the chat is easier to see than the small icons elsewhere. Says the iPhone app is easier than the web version.</td></tr>
+        <tr><td>P3</td><td><span class="chip no">Not completed</span> by choice</td><td>Typed and explored many features. Shared personal details about saving money and investing. Would copy the list into a notebook by hand instead of saving it digitally.</td></tr>
+        <tr><td>P4</td><td><span class="chip alt">Another way</span></td><td>ChatGPT made a clickable checklist, so she would return to ChatGPT and tick items off instead of copying to Notes.</td></tr>
+        <tr><td>P5</td><td><span class="chip ok">Completed</span></td><td>Found the copy icon at the bottom of the answer. Polite to the bot and clicked the list to test it. Says the icon is too small and a label would help.</td></tr>
+      </table></div>
+
+      <div class="ag-quotes">
+        <blockquote class="ag-quote"><p>"Clueless."</p><span>P5, on how someone who does not know the copy icon would feel</span></blockquote>
+        <blockquote class="ag-quote"><p>"That's all for today."</p><span>The phrase that finally ended P1's voice conversation. He expected it to end like a customer-support call.</span></blockquote>
+        <blockquote class="ag-quote"><p>"Copy the entire thing and paste it in my notes."</p><span>P1 asked ChatGPT instead of finding the copy icon.</span></blockquote>
+      </div>
+
+      <h3 style="margin:22px 0 6px;font-size:1.02rem">What they liked, and what they struggled with</h3>
+      <div class="tw"><table class="ag-table">
+        <tr><th>Who</th><th>Liked</th><th>Struggled with</th></tr>
+        <tr><td>P1</td><td>Talking to ChatGPT, the trip map</td><td>Unclear when voice or dictation is listening. Voice does not end naturally.</td></tr>
+        <tr><td>P2</td><td>Arrows that mark links, easy copying, the iPhone app</td><td>Underlined links look like headings. The blue voice circle does not show it is listening. Hard to stop.</td></tr>
+        <tr><td>P3</td><td>Detailed, thorough answers</td><td>Unclear what voice and dictation do. Prefers to verify information himself.</td></tr>
+        <tr><td>P4</td><td>Suggested follow-ups, lots of trip information, the clickable checklist</td><td>Camera and files not obvious. Starting voice unclear. Link underlines hard to see.</td></tr>
+        <tr><td>P5</td><td>Helpful answers, the map, finding the copy icon</td><td>Links and map not clickable enough. Copy icon too small and unlabeled.</td></tr>
+      </table></div>
+
+      <h3 style="margin:22px 0 6px;font-size:1.02rem">Memory and privacy</h3>
+      <p>I asked three participants about voice, memory and privacy. None of them knew how to see or manage what ChatGPT remembers, and none knew its privacy policies.</p>
+      <div class="tw"><table class="ag-table">
+        <tr><th>Who</th><th>Knows it has memory?</th><th>Knows how to manage it?</th><th>Aware of privacy policies?</th></tr>
+        <tr><td>P2</td><td>Yes. She has noticed answers using things she said much earlier.</td><td>No</td><td>No, but avoids sharing bank or very personal details because of news stories.</td></tr>
+        <tr><td>P3</td><td>No. Surprised an AI could remember things weeks later, and asked how that differs from a human.</td><td>No</td><td>Not asked</td></tr>
+        <tr><td>P5</td><td>Yes, in general.</td><td>No</td><td>No, and would like to learn more.</td></tr>
+      </table></div>
+    </div>
+
+    <div class="cs-section fade-up">
+      <span class="cs-section-label">09 · Problems and fixes</span>
+      <h2>Seven problems, five confirmed from my review</h2>
+      <p>Testing confirmed all five problems from my expert review and found two new ones. Each fix below is a wireframe I made in the ChatGPT iOS dark mode style, so it can be compared with the real screens. Green numbers match the call-outs underneath.</p>
+      <div class="tw"><table class="ag-table">
+        <tr><th>#</th><th>Problem</th><th>Participants affected</th><th>Matches expert review?</th><th>Severity</th></tr>
+        <tr><td>1</td><td>Camera and file upload hidden behind "+"</td><td>P3, P4, P5 (typed instead)</td><td>Yes</td><td><span class="sev">3</span></td></tr>
+        <tr><td>2</td><td>Links and sources not recognizable</td><td>P1, P2, P4, P5</td><td>Yes</td><td><span class="sev">3</span></td></tr>
+        <tr><td>3</td><td>Unclear when voice or dictation is listening, and how to end it</td><td>P1, P2, P3, P4</td><td>Yes</td><td><span class="sev">3</span></td></tr>
+        <tr><td>4</td><td>Small, unlabeled action icons (copy)</td><td>P1, P2, P5</td><td>Yes</td><td><span class="sev">3</span></td></tr>
+        <tr><td>5</td><td>Memory and privacy unclear and hard to reach</td><td>P2, P3, P5</td><td>Yes</td><td><span class="sev">3</span></td></tr>
+        <tr><td>6</td><td>Scroll-to-bottom button easy to miss</td><td>P2</td><td>New</td><td><span class="sev s2">2</span></td></tr>
+        <tr><td>7</td><td>Highlighted text not used as context</td><td>P1</td><td>New</td><td><span class="sev s2">2</span></td></tr>
+      </table></div>
+      
+      <div class="ag-prob">
+        <div class="meta"><span class="n">Problem 1</span><span class="sev ">Severity 3</span><span>Affected: P3, P4, P5 typed instead</span><span>Matches expert review problem 1</span></div>
+        <h3>Camera and file upload are hidden behind "+"</h3>
+        <p class="w">Only P2, an experienced user, attached an image. <b>P3, P4 and P5 typed the problem out even when it was right in front of them.</b> P4 has used the camera before, but has to go into attachments to find it and said she would have found it if it were highlighted better.</p>
+        <div class="heur"><span>Nielsen #6 Recognition rather than recall: users must remember upload options live behind "+"</span><span>Nielsen #2 Match between system and the real world: "+" does not suggest "attach a photo" to this age group</span></div>
+        <div class="ba"><div class="col before"><h5>Before: current interface</h5><figure><img src="assets/agetech/p1_before.jpg" alt="The &quot;+&quot; on iOS and web, circled in red" loading="lazy"><figcaption>Before: the "+" on iOS and web, circled</figcaption></figure></div><div class="col after"><h5>After: my proposed fix</h5><figure><img src="assets/agetech/p1_after.jpg" alt="After: labeled shortcuts and a menu with everyday options first" loading="lazy"><figcaption>After: labeled shortcuts and a menu with everyday options first</figcaption></figure><ol class="call"><li><span><b>Labeled shortcut buttons</b> above the message box on a new chat: "Take a photo," "Upload a file," "Talk out loud."</span></li><li><span><b>"+" becomes "Add"</b> with a paperclip, a familiar attach symbol plus a word.</span></li><li><span><b>One-time tip</b> on first use that points to the photo button.</span></li><li><span><b>Everyday options first:</b> camera, photos, scan and files at the top in larger text.</span></li><li><span><b>Advanced tools below</b> under "More tools" so they do not compete.</span></li></ol></div></div>
+        <ul class="fixes"><li><b>Labeled shortcuts.</b> Buttons such as "Take a photo" and "Upload a file" above the message box on a new chat.</li><li><b>Clearer icon.</b> Replace "+" with a paperclip and the word "Add."</li><li><b>One-time tip.</b> On first use: "You can send a photo and ask about it."</li></ul>
+      </div>
+      <div class="ag-prob">
+        <div class="meta"><span class="n">Problem 2</span><span class="sev ">Severity 3</span><span>Affected: P1, P2, P4, P5</span><span>Matches expert review problem 3</span></div>
+        <h3>Links and sources are not recognizable</h3>
+        <p class="w"><b>P1 did not open a single link or outside source.</b> P2 said underlining was not enough to tell her something was a link; only the links with arrow icons looked clickable. P4 found underlines hard to notice and P5 said links and the map were not clickable enough. P1 and P2 preferred to stay inside ChatGPT, so <b>prices were never verified</b>.</p>
+        <div class="heur"><span>Nielsen #4 Consistency and standards: some links have arrows, some only an underline</span><span>Nielsen #1 Visibility of system status: users cannot tell where facts came from</span><span>Nielsen #9 Recognize and recover from errors: without visible sources, users cannot catch outdated prices</span></div>
+        <div class="ba"><div class="col before"><h5>Before: current interface</h5><figure><img src="assets/agetech/p2_before.jpg" alt="Links with an arrow icon, and a plain underline, circled in red" loading="lazy"><figcaption>Before: links with an arrow, and a plain underline</figcaption></figure></div><div class="col after"><h5>After: my proposed fix</h5><figure><img src="assets/agetech/p2_after.jpg" alt="After: a source banner and larger, named sources" loading="lazy"><figcaption>After: a source banner and larger, named sources</figcaption></figure><ol class="call"><li><span><b>Source banner</b> on every answer: searched the web, how many sources, and when. Or "from general knowledge, not checked online" with a button to search.</span></li><li><span><b>Larger, named sources</b> with the site name and what it covers, instead of tiny link chips.</span></li><li><span><b>"Double-check this" button</b> next to prices and times that opens the official site.</span></li><li><span><b>Tappable mistakes notice.</b> The small gray disclaimer becomes larger text that opens a plain guide on when to verify.</span></li></ol></div></div>
+        <ul class="fixes"><li><b>One clear link style.</b> A button-like chip with the site name and an "opens in new tab" arrow.</li><li><b>Source banner</b> at the top of each answer.</li><li><b>"Double-check this"</b> next to prices and times.</li></ul>
+      </div>
+      <div class="ag-prob">
+        <div class="meta"><span class="n">Problem 3</span><span class="sev ">Severity 3</span><span>Affected: P1, P2, P3, P4</span><span>Matches expert review problem 2</span></div>
+        <h3>Unclear when voice or dictation is listening, and how to end it</h3>
+        <p class="w"><b>P1 tapped voice and waited for ChatGPT to speak first</b>, because the blue circle did not tell him to start. With dictation he could not tell recording had started, because the gray sound-level dots have low contrast. His voice chat kept going after "Got it" and "Thanks." P2 said the blue circle does not show it is listening. P3 was unsure what the two buttons do and P4 said starting voice is not clear.</p>
+        <div class="heur"><span>Nielsen #1 Visibility of system status: no clear "listening" state</span><span>Nielsen #2 Match with the real world: users expect a voice chat to end like a phone call</span><span>Nielsen #4 Consistency and standards: two similar speech icons side by side</span><span>Nielsen #3 User control and freedom: no obvious way to end it</span></div>
+        <div class="ba"><div class="col before"><h5>Before: current interface</h5><figure><img src="assets/agetech/p3_before.jpg" alt="Two look-alike icons, the faint dictation dots and the blue circle, all circled in red" loading="lazy"><figcaption>Before: dictation and voice icons side by side, the blue circle, faint sound dots</figcaption></figure></div><div class="col after"><h5>After: my proposed fix</h5><figure><img src="assets/agetech/p3_after.jpg" alt="After: labeled controls and a large status line" loading="lazy"><figcaption>After: labeled controls and a large status line</figcaption></figure><ol class="call"><li><span><b>Text labels</b> on each speech control: "Type by voice" and "Talk with ChatGPT," each with a short line explaining it.</span></li><li><span><b>Bigger, separated buttons</b> so it is harder to tap the wrong one.</span></li><li><span><b>Large status line:</b> "Listening..." with a Listening, Thinking, Speaking indicator.</span></li><li><span><b>Voice settings on the voice screen</b>, not only in Settings.</span></li></ol></div></div>
+        <ul class="fixes"><li><b>Labeled controls</b> with a short explanation each.</li><li><b>Large status line</b> in voice mode.</li><li><b>Visible dictation state:</b> high-contrast sound levels plus a "Recording" label and timer.</li><li><b>Clear ending:</b> an "End" button, and ChatGPT offers to end when the user says thanks.</li></ul>
+      </div>
+      <div class="ag-prob">
+        <div class="meta"><span class="n">Problem 4</span><span class="sev ">Severity 3</span><span>Affected: P1, P2, P5</span><span>Matches expert review problem 5</span></div>
+        <h3>Small, unlabeled action icons</h3>
+        <p class="w">P5 found the copy icon at the bottom of the answer but said it is too small, and that <b>someone who did not know the icon would be "clueless."</b> P1 never used the icons and asked ChatGPT to copy for him. P2 also asked for a copy-ready list instead of relying on the icons. <b>People ask ChatGPT to do things instead of finding buttons.</b></p>
+        <div class="heur"><span>Nielsen #6 Recognition rather than recall: icon meanings must be known in advance</span><span>Nielsen #8 Aesthetic and minimalist design: minimal icons hide their function from this audience</span></div>
+        <div class="ba"><div class="col before"><h5>Before: current interface</h5><figure><img src="assets/agetech/p4_before.jpg" alt="The icon row under an answer on iOS and web, circled in red" loading="lazy"><figcaption>Before: the small icon row under an answer, circled</figcaption></figure></div><div class="col after"><h5>After: my proposed fix</h5><figure><img src="assets/agetech/p4_after.jpg" alt="After: labeled actions, a visible Edit and a Copied confirmation" loading="lazy"><figcaption>After: labeled actions, a visible Edit and a Copied confirmation</figcaption></figure><ol class="call"><li><span><b>Labeled actions</b> under each answer: "Copy," "Read aloud," "Try again."</span></li><li><span><b>Larger, higher-contrast buttons</b> with more space, sized for large text.</span></li><li><span><b>Visible "Edit" button</b> on the last message, so fixing a request does not depend on long-press.</span></li><li><span><b>Version arrows in words:</b> "Version 2 of 2" keeps the first answer.</span></li><li><span><b>"Copied" confirmation:</b> the text is ready to paste.</span></li></ol></div></div>
+        <ul class="fixes"><li><b>Text labels.</b> "Copy," "Read aloud," "Try again."</li><li><b>Bigger targets</b> with more space between them.</li><li><b>Confirmation</b> after copying: "Copied. You can now paste it."</li></ul>
+      </div>
+      <div class="ag-prob">
+        <div class="meta"><span class="n">Problem 5</span><span class="sev ">Severity 3</span><span>Affected: P2, P3, P5</span><span>Matches expert review problem 4</span></div>
+        <h3>Memory and privacy are unclear and hard to reach</h3>
+        <p class="w">P2 has noticed ChatGPT using things she said much earlier but does not know how to see what it remembers. P3 did not know ChatGPT could remember anything. P5 knows AI can store memories but not how to check them. <b>None of the three knew the privacy policies, and P3 shared personal financial details without knowing they might be remembered.</b> ChatGPT rarely says what it has saved, and reaching memory takes more than four steps.</p>
+        <div class="heur"><span>Nielsen #1 Visibility of system status: saving happens out of sight</span><span>Nielsen #3 User control and freedom: undoing a memory takes many steps</span><span>Nielsen #10 Help and documentation: privacy information is not where users look</span></div>
+        <div class="ba"><div class="col before"><h5>Before: current interface</h5><figure><img src="assets/agetech/p5_before_ios.jpg" alt="Finding memory on iOS: it takes more than four steps" loading="lazy"><figcaption>Before: the path to memory on iOS</figcaption></figure><figure><img src="assets/agetech/p5_before_web.jpg" alt="The same path on web" loading="lazy"><figcaption>Before: the same path on web</figcaption></figure></div><div class="col after"><h5>After: my proposed fix</h5><figure><img src="assets/agetech/p5_after.jpg" alt="After: a &quot;Remembered&quot; notice, one-tap memory and a labeled private chat" loading="lazy"><figcaption>After: a "Remembered" notice, one-tap memory and a labeled private chat</figcaption></figure><ol class="call"><li><span><b>"Remembered" notice</b> in the chat, with Undo and Manage memory buttons.</span></li><li><span><b>"What do you remember about me?"</b> in the main menu opens the memory list in one tap.</span></li><li><span><b>Clearly labeled private chat</b> in the menu and at the top of the screen.</span></li><li><span><b>Plain-language card</b> the first time: what private means, not saved and not remembered.</span></li></ol></div></div>
+        <ul class="fixes"><li><b>Inline notice</b> whenever something is saved.</li><li><b>One-tap access</b> to memory from the main menu.</li><li><b>Labeled private chat</b> with a plain explanation of what is and is not saved.</li></ul>
+      </div>
+      <div class="ag-prob">
+        <div class="meta"><span class="n">Problem 6</span><span class="sev s2">Severity 2</span><span>Affected: P2</span><span>New, not in the expert review</span></div>
+        <h3>The scroll-to-bottom button is easy to miss</h3>
+        <p class="w">After scrolling up four to five times through a long trip plan, <b>P2 did not notice the down-arrow button</b> and scrolled all the way back down by hand.</p>
+        <div class="heur"><span>Nielsen #6 Recognition rather than recall</span><span>Nielsen #7 Flexibility and efficiency of use: the shortcut exists, but its small, unlabeled icon is easy to overlook</span></div>
+        <div class="ba one"><div class="col before"><h5>Before: current interface</h5><figure><img src="assets/agetech/p6_before.jpg" alt="The small down-arrow button, circled in red" loading="lazy"><figcaption>Before: the small down arrow, circled</figcaption></figure></div></div>
+        <ul class="fixes"><li><b>Labeled pill.</b> Turn the arrow into a larger button: "Back to latest."</li><li><b>Stronger contrast</b> so it stands out from the conversation behind it.</li></ul>
+      </div>
+      <div class="ag-prob">
+        <div class="meta"><span class="n">Problem 7</span><span class="sev s2">Severity 2</span><span>Affected: P1</span><span>New, not in the expert review</span></div>
+        <h3>Highlighted text is not used as context</h3>
+        <p class="w">P1 highlighted a phrase and dictated a question about it, but <b>ChatGPT did not use the highlighted text</b>.</p>
+      </div>
+
+      <h3 style="margin:26px 0 8px;font-size:1.05rem">Patterns across the problems</h3>
+      <div class="ag-grid">
+        <div class="ag-card"><span class="k">Overload</span><h4>Too much information can distract</h4><p>P4 enjoyed the trip information so much she lost track of building a bookable plan. A short "Your plan so far" summary with the remaining steps could keep users on track. (Nielsen #8)</p></div>
+        <div class="ag-card"><span class="k">Behavior</span><h4>People ask instead of searching</h4><p>P1 and P2 asked ChatGPT to copy text rather than use the icon. ChatGPT could reply with a one-tap "Copy list" button.</p></div>
+        <div class="ag-card"><span class="k">A good pattern</span><h4>Suggested follow-ups work</h4><p>P4 and P5 both used and liked them. They are a good model for making other features discoverable.</p></div>
+      </div>
+    </div>
+
+    <div class="cs-section fade-up">
+      <span class="cs-section-label">10 · Assumptions vs what I found</span>
+      <h2>Checking myself</h2>
+      <p>Here is each assumption from section 02 against what I observed. These are my readings of five sessions, not proof.</p>
+      <div class="ag-ava">
+        <div class="a"><small>Assumption 1</small>They treat it like Google, with short question and answer.</div>
+        <div class="ar">→</div>
+        <div class="b"><span class="verdict">Partly true</span><br>Most typed instead of using photo or voice, which fits the search habit. But P2 typed a full detailed plan and P4 kept a long conversation going, so they were not one-liners.</div>
+      </div>
+      <div class="ag-ava">
+        <div class="a"><small>Assumption 2</small>Too much control scares them.</div>
+        <div class="ar">→</div>
+        <div class="b"><span class="verdict">Not what I saw</span><br>P5 clicked, zoomed and asked follow-ups freely. Only P1 asked me before clicking. The bigger problem was that controls were hard to find: Edit, copy, voice and memory.</div>
+      </div>
+      <div class="ag-ava">
+        <div class="a"><small>Assumption 3</small>It is rarely one question and one answer.</div>
+        <div class="ar">→</div>
+        <div class="b"><span class="verdict">Held up</span><br>The trip and list tasks ran over several turns. P4 and P5 used suggested follow-ups, and P3 asked ChatGPT how to verify its own answer.</div>
+      </div>
+      <div class="ag-ava">
+        <div class="a"><small>Assumption 4</small>They befriend it and share their worries.</div>
+        <div class="ar">→</div>
+        <div class="b"><span class="verdict">Polite, not confiding</span><br>P4 and P5 said please and thank you to ChatGPT. P3 shared personal financial details without knowing they might be remembered, and P2 avoids sharing bank details. I did not see anyone share emotions or personal problems in these tasks.</div>
+      </div>
+    </div>
+
+    <div class="cs-section fade-up">
+      <span class="cs-section-label">11 · Limits of the study</span>
+      <h2>What these results can and cannot say</h2>
+      <div class="ag-grid">
+        <div class="ag-card"><span class="k">Sample</span><h4>More tech-confident than typical</h4><p>Four of five were comfortable with digital tools and three run or help run a business. Only P3 matched the less technical, retired user I expected to be common.</p></div>
+        <div class="ag-card"><span class="k">Device</span><h4>Different from my target</h4><p>Typical users would be on the phone app. Some difficulty may come from an unfamiliar device. P1 is used to a Mac, and P2 said ChatGPT felt easier on her iPhone.</p></div>
+        <div class="ag-card"><span class="k">Age</span><h4>Oldest users under-represented</h4><p>Four of five were in their 50s. Only P3 is over 65.</p></div>
+        <div class="ag-card"><span class="k">Recruiting</span><h4>Convenience sample</h4><p>All participants were people I know. They may have been more patient, polite or eager to succeed, which could make ChatGPT look easier than it is.</p></div>
+      </div>
+      <div class="ag-note"><b>How I used AI.</b> I used AI to help word sentences from my own observations and test notes. I also prompted it with the fixes I had already decided on to generate the wireframe screens, as a tool for efficiency. The research, the findings and the design decisions are mine.</div>
+    </div>
+
+    <div class="cs-section fade-up">
+      <span class="cs-section-label">12 · Takeaways</span>
+      <h2>What this taught me</h2>
+      <div class="insight-grid">
+        <div class="insight-card"><span class="insight-card-icon">🏷️</span><h4>Label it, do not hide it</h4><p>A "+" or a lone icon asks people to remember what it does. A word removes the guess.</p></div>
+        <div class="insight-card"><span class="insight-card-icon">📣</span><h4>Say what the system is doing</h4><p>Listening, searched the web, remembered. Quiet states made people unsure and less trusting.</p></div>
+        <div class="insight-card"><span class="insight-card-icon">↩️</span><h4>Let people undo and end things</h4><p>An End button, an Undo on memory and a visible Edit give control back without asking people to hunt for it.</p></div>
+        <div class="insight-card"><span class="insight-card-icon">💬</span><h4>Teach through the conversation</h4><p>Suggested follow-ups worked well for P4 and P5, so the same pattern can surface other features.</p></div>
+      </div>
+    </div>
+
+    <div class="divider"></div>
+    <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:16px;padding-bottom:48px;">
+      <a href="projects.html" class="btn">← All projects</a>
+      <a href="aashray.html" class="btn btn-filled">Next: Aashray →</a>
+    </div>
+
+  </div>
+</div>
+
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-left">Viha Nagarkatti</div>
+    <ul class="footer-links">
+      <li><a href="https://www.linkedin.com/in/viha-nagarkatti-382a371a8" target="_blank">LinkedIn</a></li>
+      <li><a href="mailto:vihanagarkatti@gmail.com">Email</a></li>
+      <li><a href="projects.html">Projects</a></li>
+    </ul>
+  </div>
+</footer>
+
+<!-- ══ INFORMATION DESK (chatbot), logic lives in main.js ══ -->
+<div class="chat-announce" id="chatAnnounce"><button class="announce-dismiss" id="announceDismiss" aria-label="Dismiss">✕</button><span class="announce-headline">Need help finding something?</span><p class="announce-body">Ask me about projects, experience, skills or how to reach Viha.</p><button class="announce-cta" id="announceCta">Ask me anything →</button></div>
+<button class="chat-toggle" id="chatToggle" aria-label="Ask me anything about Viha. Open chat"><span class="ct-icon" aria-hidden="true">?</span><span class="ct-label">Ask me anything <small>(about Viha)</small></span></button>
+<div class="chat-panel" id="chatPanel" role="dialog" aria-label="Ask me anything about Viha"><div class="chat-header"><span class="chat-header-icon" aria-hidden="true">?</span><div>Ask me anything <span class="ask-sub">(about Viha)</span><small>Projects, skills, experience, contact</small></div><button class="chat-close" id="chatClose" aria-label="Close chat">✕</button></div><div class="chat-messages" id="chatMessages"></div><div class="chat-input-row"><input class="chat-input" id="chatInput" type="text" placeholder="Ask about projects, tools, availability…" autocomplete="off" aria-label="Type your question" /><button class="chat-send" id="chatSend" aria-label="Send">↑</button></div></div>
+
+<script src="main.js"></script>
+</body>
+</html>
